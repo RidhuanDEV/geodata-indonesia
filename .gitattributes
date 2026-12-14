@@ -1,0 +1,14 @@
+# Script dan dokumen
+*.sh   text eol=lf
+*.py   text eol=lf
+*.md   text eol=lf
+*.yml  text eol=lf
+*.ps1  text eol=crlf
+
+# Data disimpan byte-identik (checksum tetap sama di semua OS).
+# Baris ini sengaja di akhir agar mengalahkan aturan di atas untuk file sumber.
+*.csv  -text
+*.json -text
+*.sql  -text
+*.db   binary
+wilayah/sumber/** -text

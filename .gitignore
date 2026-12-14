@@ -1,0 +1,21 @@
+# Data peta besar: diunduh/di-build lokal, tidak di-commit
+osrm/data/
+*.osm.pbf
+*.osm.pbf.md5
+*.osrm
+*.osrm.*
+*.mbtiles
+
+# Lingkungan lokal
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

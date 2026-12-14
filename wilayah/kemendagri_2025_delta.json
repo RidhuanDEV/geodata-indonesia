@@ -1,0 +1,6667 @@
+{
+ "reference": {
+  "edition_stated_in_file": "300.2.2-2138 Tahun 2025",
+  "source": "https://github.com/cahyadsn/wilayah db/wilayah.sql (MIT License, (c) 2025 cahya dsn)",
+  "counts": {
+   "PRO": 38,
+   "KAB": 514,
+   "KEC": 7285,
+   "DES": 83762
+  }
+ },
+ "summary": {
+  "added_in_2025": 107,
+  "not_in_2025": 104,
+  "renamed_or_respelled": 778,
+  "not_in_2025_with_recode_candidate": 90
+ },
+ "added_in_2025": [
+  {
+   "type": "DES",
+   "kd_dagri": "1101012001",
+   "nama_dagri": "Keude Bakongan",
+   "induk": {
+    "kd_dagri": "110101",
+    "nama": "Bakongan"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1603112009",
+   "nama_dagri": "Ujan Mas Ulu",
+   "induk": {
+    "kd_dagri": "160311",
+    "nama": "Ujan Mas"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3602282009",
+   "nama_dagri": "Cikaratuan",
+   "induk": {
+    "kd_dagri": "360228",
+    "nama": "Cigemblong"
+   }
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "720124",
+   "nama_dagri": "Toili Jaya",
+   "induk": {
+    "kd_dagri": "7201",
+    "nama": "Kabupaten Banggai"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7201242001",
+   "nama_dagri": "Tolisu",
+   "induk": {
+    "kd_dagri": "720124",
+    "nama": "Toili Jaya"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7201242002",
+   "nama_dagri": "Mekar Kencana",
+   "induk": {
+    "kd_dagri": "720124",
+    "nama": "Toili Jaya"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7201242003",
+   "nama_dagri": "Marga Kencana",
+   "induk": {
+    "kd_dagri": "720124",
+    "nama": "Toili Jaya"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7201242004",
+   "nama_dagri": "Mulyasari",
+   "induk": {
+    "kd_dagri": "720124",
+    "nama": "Toili Jaya"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7201242005",
+   "nama_dagri": "Tirta Jaya",
+   "induk": {
+    "kd_dagri": "720124",
+    "nama": "Toili Jaya"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7201242006",
+   "nama_dagri": "Saribuana",
+   "induk": {
+    "kd_dagri": "720124",
+    "nama": "Toili Jaya"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7201242007",
+   "nama_dagri": "Tohitisari",
+   "induk": {
+    "kd_dagri": "720124",
+    "nama": "Toili Jaya"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7201242008",
+   "nama_dagri": "Sindang Baru",
+   "induk": {
+    "kd_dagri": "720124",
+    "nama": "Toili Jaya"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7201242009",
+   "nama_dagri": "Bukit Jaya",
+   "induk": {
+    "kd_dagri": "720124",
+    "nama": "Toili Jaya"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7201242010",
+   "nama_dagri": "Piondo",
+   "induk": {
+    "kd_dagri": "720124",
+    "nama": "Toili Jaya"
+   }
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "720620",
+   "nama_dagri": "Sombori Kepulauan",
+   "induk": {
+    "kd_dagri": "7206",
+    "nama": "Kabupaten Morowali"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7206202001",
+   "nama_dagri": "Tanjung Harapan",
+   "induk": {
+    "kd_dagri": "720620",
+    "nama": "Sombori Kepulauan"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7206202002",
+   "nama_dagri": "Matano",
+   "induk": {
+    "kd_dagri": "720620",
+    "nama": "Sombori Kepulauan"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7206202003",
+   "nama_dagri": "Tanona",
+   "induk": {
+    "kd_dagri": "720620",
+    "nama": "Sombori Kepulauan"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7206202004",
+   "nama_dagri": "Tanjung Tiram",
+   "induk": {
+    "kd_dagri": "720620",
+    "nama": "Sombori Kepulauan"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7206202005",
+   "nama_dagri": "Matarape",
+   "induk": {
+    "kd_dagri": "720620",
+    "nama": "Sombori Kepulauan"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7206202006",
+   "nama_dagri": "Mbokita",
+   "induk": {
+    "kd_dagri": "720620",
+    "nama": "Sombori Kepulauan"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7206202007",
+   "nama_dagri": "Dongkalan",
+   "induk": {
+    "kd_dagri": "720620",
+    "nama": "Sombori Kepulauan"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7206202008",
+   "nama_dagri": "Pulau Tengah",
+   "induk": {
+    "kd_dagri": "720620",
+    "nama": "Sombori Kepulauan"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7206202009",
+   "nama_dagri": "Masadian",
+   "induk": {
+    "kd_dagri": "720620",
+    "nama": "Sombori Kepulauan"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7206202010",
+   "nama_dagri": "Pulau Tiga",
+   "induk": {
+    "kd_dagri": "720620",
+    "nama": "Sombori Kepulauan"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7206202011",
+   "nama_dagri": "La Lemo",
+   "induk": {
+    "kd_dagri": "720620",
+    "nama": "Sombori Kepulauan"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7206202012",
+   "nama_dagri": "Lamontoli",
+   "induk": {
+    "kd_dagri": "720620",
+    "nama": "Sombori Kepulauan"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7206202013",
+   "nama_dagri": "Pulau Dua Darat",
+   "induk": {
+    "kd_dagri": "720620",
+    "nama": "Sombori Kepulauan"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7405182006",
+   "nama_dagri": "Ranowila",
+   "induk": {
+    "kd_dagri": "740518",
+    "nama": "Wolasi"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7405242009",
+   "nama_dagri": "Wonua Koa",
+   "induk": {
+    "kd_dagri": "740524",
+    "nama": "Sabulakoa"
+   }
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "810516",
+   "nama_dagri": "Ukar Sengan",
+   "induk": {
+    "kd_dagri": "8105",
+    "nama": "Kabupaten Seram Bagian Timur"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "8105162001",
+   "nama_dagri": "Urung",
+   "induk": {
+    "kd_dagri": "810516",
+    "nama": "Ukar Sengan"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "8105162002",
+   "nama_dagri": "Kwamor Kecil Mata Ata",
+   "induk": {
+    "kd_dagri": "810516",
+    "nama": "Ukar Sengan"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "8105162003",
+   "nama_dagri": "Kwamor Kecil Mata Wawa",
+   "induk": {
+    "kd_dagri": "810516",
+    "nama": "Ukar Sengan"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "8105162004",
+   "nama_dagri": "Kwamor Besar Ena",
+   "induk": {
+    "kd_dagri": "810516",
+    "nama": "Ukar Sengan"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "8105162005",
+   "nama_dagri": "Kwamor Besar Witau",
+   "induk": {
+    "kd_dagri": "810516",
+    "nama": "Ukar Sengan"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "8105162006",
+   "nama_dagri": "Guli-Guli",
+   "induk": {
+    "kd_dagri": "810516",
+    "nama": "Ukar Sengan"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "8105162007",
+   "nama_dagri": "Manggis",
+   "induk": {
+    "kd_dagri": "810516",
+    "nama": "Ukar Sengan"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "8105162008",
+   "nama_dagri": "Ainena",
+   "induk": {
+    "kd_dagri": "810516",
+    "nama": "Ukar Sengan"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "8105162009",
+   "nama_dagri": "Mugusinis",
+   "induk": {
+    "kd_dagri": "810516",
+    "nama": "Ukar Sengan"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "8105162010",
+   "nama_dagri": "Akat Fadedo",
+   "induk": {
+    "kd_dagri": "810516",
+    "nama": "Ukar Sengan"
+   }
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "920231",
+   "nama_dagri": "Aimasi",
+   "induk": {
+    "kd_dagri": "9202",
+    "nama": "Kabupaten Manokwari"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202312001",
+   "nama_dagri": "Kerenu",
+   "induk": {
+    "kd_dagri": "920231",
+    "nama": "Aimasi"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202312002",
+   "nama_dagri": "Wasegi Indah",
+   "induk": {
+    "kd_dagri": "920231",
+    "nama": "Aimasi"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202312003",
+   "nama_dagri": "Udapi Hilir",
+   "induk": {
+    "kd_dagri": "920231",
+    "nama": "Aimasi"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202312004",
+   "nama_dagri": "Waseki Pop",
+   "induk": {
+    "kd_dagri": "920231",
+    "nama": "Aimasi"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202312005",
+   "nama_dagri": "Uhyehebrig",
+   "induk": {
+    "kd_dagri": "920231",
+    "nama": "Aimasi"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202312006",
+   "nama_dagri": "Kali Amin",
+   "induk": {
+    "kd_dagri": "920231",
+    "nama": "Aimasi"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202312007",
+   "nama_dagri": "Bogor",
+   "induk": {
+    "kd_dagri": "920231",
+    "nama": "Aimasi"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202312008",
+   "nama_dagri": "Aimasi",
+   "induk": {
+    "kd_dagri": "920231",
+    "nama": "Aimasi"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202312009",
+   "nama_dagri": "Lismaungu",
+   "induk": {
+    "kd_dagri": "920231",
+    "nama": "Aimasi"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202312010",
+   "nama_dagri": "Bedip Matoa",
+   "induk": {
+    "kd_dagri": "920231",
+    "nama": "Aimasi"
+   }
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "920232",
+   "nama_dagri": "Mokwam",
+   "induk": {
+    "kd_dagri": "9202",
+    "nama": "Kabupaten Manokwari"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202322001",
+   "nama_dagri": "Duweibey",
+   "induk": {
+    "kd_dagri": "920232",
+    "nama": "Mokwam"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202322002",
+   "nama_dagri": "Mingre",
+   "induk": {
+    "kd_dagri": "920232",
+    "nama": "Mokwam"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202322003",
+   "nama_dagri": "Figoud",
+   "induk": {
+    "kd_dagri": "920232",
+    "nama": "Mokwam"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202322004",
+   "nama_dagri": "Kwau",
+   "induk": {
+    "kd_dagri": "920232",
+    "nama": "Mokwam"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202322005",
+   "nama_dagri": "Mokwam",
+   "induk": {
+    "kd_dagri": "920232",
+    "nama": "Mokwam"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202322006",
+   "nama_dagri": "Syou",
+   "induk": {
+    "kd_dagri": "920232",
+    "nama": "Mokwam"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202322007",
+   "nama_dagri": "Amber",
+   "induk": {
+    "kd_dagri": "920232",
+    "nama": "Mokwam"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202322008",
+   "nama_dagri": "Asarbey",
+   "induk": {
+    "kd_dagri": "920232",
+    "nama": "Mokwam"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202322009",
+   "nama_dagri": "Minoqbei",
+   "induk": {
+    "kd_dagri": "920232",
+    "nama": "Mokwam"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202322010",
+   "nama_dagri": "Bahamyenti",
+   "induk": {
+    "kd_dagri": "920232",
+    "nama": "Mokwam"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202322011",
+   "nama_dagri": "Kipuwau",
+   "induk": {
+    "kd_dagri": "920232",
+    "nama": "Mokwam"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202322012",
+   "nama_dagri": "Aiwow",
+   "induk": {
+    "kd_dagri": "920232",
+    "nama": "Mokwam"
+   }
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "920233",
+   "nama_dagri": "Masni Utara",
+   "induk": {
+    "kd_dagri": "9202",
+    "nama": "Kabupaten Manokwari"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202332001",
+   "nama_dagri": "Sibuni",
+   "induk": {
+    "kd_dagri": "920233",
+    "nama": "Masni Utara"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202332002",
+   "nama_dagri": "Kali Merah",
+   "induk": {
+    "kd_dagri": "920233",
+    "nama": "Masni Utara"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202332003",
+   "nama_dagri": "Prafi Barat",
+   "induk": {
+    "kd_dagri": "920233",
+    "nama": "Masni Utara"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202332004",
+   "nama_dagri": "Macuan",
+   "induk": {
+    "kd_dagri": "920233",
+    "nama": "Masni Utara"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202332005",
+   "nama_dagri": "Meiforga",
+   "induk": {
+    "kd_dagri": "920233",
+    "nama": "Masni Utara"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202332006",
+   "nama_dagri": "Muara Prafi",
+   "induk": {
+    "kd_dagri": "920233",
+    "nama": "Masni Utara"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202332007",
+   "nama_dagri": "Makwan",
+   "induk": {
+    "kd_dagri": "920233",
+    "nama": "Masni Utara"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202332008",
+   "nama_dagri": "Urey",
+   "induk": {
+    "kd_dagri": "920233",
+    "nama": "Masni Utara"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202332009",
+   "nama_dagri": "Mantedi",
+   "induk": {
+    "kd_dagri": "920233",
+    "nama": "Masni Utara"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202332010",
+   "nama_dagri": "Aska",
+   "induk": {
+    "kd_dagri": "920233",
+    "nama": "Masni Utara"
+   }
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "920234",
+   "nama_dagri": "Wasirawi",
+   "induk": {
+    "kd_dagri": "9202",
+    "nama": "Kabupaten Manokwari"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202342001",
+   "nama_dagri": "Moubja",
+   "induk": {
+    "kd_dagri": "920234",
+    "nama": "Wasirawi"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202342002",
+   "nama_dagri": "Meyof II",
+   "induk": {
+    "kd_dagri": "920234",
+    "nama": "Wasirawi"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202342003",
+   "nama_dagri": "Membowi",
+   "induk": {
+    "kd_dagri": "920234",
+    "nama": "Wasirawi"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202342004",
+   "nama_dagri": "Ririnfos",
+   "induk": {
+    "kd_dagri": "920234",
+    "nama": "Wasirawi"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202342005",
+   "nama_dagri": "Wariori Indah",
+   "induk": {
+    "kd_dagri": "920234",
+    "nama": "Wasirawi"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202342006",
+   "nama_dagri": "Merejemeg",
+   "induk": {
+    "kd_dagri": "920234",
+    "nama": "Wasirawi"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202342007",
+   "nama_dagri": "Wamfoura",
+   "induk": {
+    "kd_dagri": "920234",
+    "nama": "Wasirawi"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202342008",
+   "nama_dagri": "Meyeruk",
+   "induk": {
+    "kd_dagri": "920234",
+    "nama": "Wasirawi"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202342009",
+   "nama_dagri": "Aurmios",
+   "induk": {
+    "kd_dagri": "920234",
+    "nama": "Wasirawi"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202342010",
+   "nama_dagri": "Muara Wariori",
+   "induk": {
+    "kd_dagri": "920234",
+    "nama": "Wasirawi"
+   }
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "920235",
+   "nama_dagri": "Moruj Mega",
+   "induk": {
+    "kd_dagri": "9202",
+    "nama": "Kabupaten Manokwari"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202352001",
+   "nama_dagri": "Mubraidiba",
+   "induk": {
+    "kd_dagri": "920235",
+    "nama": "Moruj Mega"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202352002",
+   "nama_dagri": "Mandopi",
+   "induk": {
+    "kd_dagri": "920235",
+    "nama": "Moruj Mega"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202352003",
+   "nama_dagri": "Mubri",
+   "induk": {
+    "kd_dagri": "920235",
+    "nama": "Moruj Mega"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202352004",
+   "nama_dagri": "Teluk Mubri",
+   "induk": {
+    "kd_dagri": "920235",
+    "nama": "Moruj Mega"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202352005",
+   "nama_dagri": "Meyes",
+   "induk": {
+    "kd_dagri": "920235",
+    "nama": "Moruj Mega"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202352006",
+   "nama_dagri": "Inya",
+   "induk": {
+    "kd_dagri": "920235",
+    "nama": "Moruj Mega"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202352007",
+   "nama_dagri": "Warbefor",
+   "induk": {
+    "kd_dagri": "920235",
+    "nama": "Moruj Mega"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202352008",
+   "nama_dagri": "Yonggam",
+   "induk": {
+    "kd_dagri": "920235",
+    "nama": "Moruj Mega"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202352009",
+   "nama_dagri": "Singgimeba",
+   "induk": {
+    "kd_dagri": "920235",
+    "nama": "Moruj Mega"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202352010",
+   "nama_dagri": "Inyei",
+   "induk": {
+    "kd_dagri": "920235",
+    "nama": "Moruj Mega"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9302032010",
+   "nama_dagri": "Upyetetko",
+   "induk": {
+    "kd_dagri": "930203",
+    "nama": "Waropko"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9302172006",
+   "nama_dagri": "Yetetko",
+   "induk": {
+    "kd_dagri": "930217",
+    "nama": "Ninati"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9304092010",
+   "nama_dagri": "Waijens",
+   "induk": {
+    "kd_dagri": "930409",
+    "nama": "Kolf Braza"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9304092011",
+   "nama_dagri": "Bumu",
+   "induk": {
+    "kd_dagri": "930409",
+    "nama": "Kolf Braza"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9304092012",
+   "nama_dagri": "Kapayap Satu",
+   "induk": {
+    "kd_dagri": "930409",
+    "nama": "Kolf Braza"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9304092013",
+   "nama_dagri": "Kapayap Dua",
+   "induk": {
+    "kd_dagri": "930409",
+    "nama": "Kolf Braza"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9304092014",
+   "nama_dagri": "Sipanap",
+   "induk": {
+    "kd_dagri": "930409",
+    "nama": "Kolf Braza"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9304102001",
+   "nama_dagri": "Komor",
+   "induk": {
+    "kd_dagri": "930410",
+    "nama": "Unir Sirau"
+   }
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9503192022",
+   "nama_dagri": "Wakunyama",
+   "induk": {
+    "kd_dagri": "950319",
+    "nama": "Ukha"
+   }
+  }
+ ],
+ "not_in_2025": [
+  {
+   "type": "DES",
+   "id": 57655,
+   "kd_dagri": "3602162018",
+   "nama_dagri": "Cikaratuan",
+   "kd_bps": "3602051005",
+   "kemungkinan_kode_baru": [
+    "3602282009"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 73451,
+   "kd_dagri": "7201092012",
+   "nama_dagri": "Tohiti Sari",
+   "kd_bps": "7202010015",
+   "kemungkinan_kode_baru": [
+    "7201242007"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 73454,
+   "kd_dagri": "7201092015",
+   "nama_dagri": "Tolisu",
+   "kd_bps": "7202010019",
+   "kemungkinan_kode_baru": [
+    "7201242001"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 73452,
+   "kd_dagri": "7201092016",
+   "nama_dagri": "Piondo",
+   "kd_bps": "7202010017",
+   "kemungkinan_kode_baru": [
+    "7201242010"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 73453,
+   "kd_dagri": "7201092027",
+   "nama_dagri": "Bukit Jaya",
+   "kd_bps": "7202010018",
+   "kemungkinan_kode_baru": [
+    "7201242009"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 73464,
+   "kd_dagri": "7201092041",
+   "nama_dagri": "Sindang Baru",
+   "kd_bps": "7202010039",
+   "kemungkinan_kode_baru": [
+    "7201242008"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 73467,
+   "kd_dagri": "7201092048",
+   "nama_dagri": "Mekar Kencana",
+   "kd_bps": "7202010043",
+   "kemungkinan_kode_baru": [
+    "7201242002"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 73468,
+   "kd_dagri": "7201092049",
+   "nama_dagri": "Marga Kencana",
+   "kd_bps": "7202010044",
+   "kemungkinan_kode_baru": [
+    "7201242003"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 73466,
+   "kd_dagri": "7201092050",
+   "nama_dagri": "Sari Buana",
+   "kd_bps": "7202010042",
+   "kemungkinan_kode_baru": [
+    "7201242006"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 73473,
+   "kd_dagri": "7201092055",
+   "nama_dagri": "Mulya Sari",
+   "kd_bps": "7202010055",
+   "kemungkinan_kode_baru": [
+    "7201242004"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 73474,
+   "kd_dagri": "7201092056",
+   "nama_dagri": "Tirta Jaya",
+   "kd_bps": "7202010056",
+   "kemungkinan_kode_baru": [
+    "7201242005"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 73830,
+   "kd_dagri": "7206062018",
+   "nama_dagri": "Lalemo",
+   "kd_bps": "7203020018",
+   "kemungkinan_kode_baru": [
+    "7206202011"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 73831,
+   "kd_dagri": "7206062019",
+   "nama_dagri": "Lamontoli",
+   "kd_bps": "7203020019",
+   "kemungkinan_kode_baru": [
+    "7206202012"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 73837,
+   "kd_dagri": "7206062048",
+   "nama_dagri": "Pulau Dua Darat",
+   "kd_bps": "7203020034",
+   "kemungkinan_kode_baru": [
+    "7206202013"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 73798,
+   "kd_dagri": "7206072011",
+   "nama_dagri": "Masadian",
+   "kd_bps": "7203010010",
+   "kemungkinan_kode_baru": [
+    "7206202009"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 73800,
+   "kd_dagri": "7206072012",
+   "nama_dagri": "Pulau Tiga",
+   "kd_bps": "7203010012",
+   "kemungkinan_kode_baru": [
+    "7206202010"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 73801,
+   "kd_dagri": "7206072013",
+   "nama_dagri": "Matano",
+   "kd_bps": "7203010013",
+   "kemungkinan_kode_baru": [
+    "7206202002"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 73802,
+   "kd_dagri": "7206072014",
+   "nama_dagri": "Matarape",
+   "kd_bps": "7203010014",
+   "kemungkinan_kode_baru": [
+    "7206202005"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 73806,
+   "kd_dagri": "7206072018",
+   "nama_dagri": "Dongkalan",
+   "kd_bps": "7203010018",
+   "kemungkinan_kode_baru": [
+    "7206202007"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 73809,
+   "kd_dagri": "7206072020",
+   "nama_dagri": "Pulau Tengah",
+   "kd_bps": "7203010021",
+   "kemungkinan_kode_baru": [
+    "7206202008"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 73811,
+   "kd_dagri": "7206072021",
+   "nama_dagri": "Mbokitta",
+   "kd_bps": "7203010023",
+   "kemungkinan_kode_baru": []
+  },
+  {
+   "type": "DES",
+   "id": 73810,
+   "kd_dagri": "7206072022",
+   "nama_dagri": "Tanjung Tiram",
+   "kd_bps": "7203010022",
+   "kemungkinan_kode_baru": [
+    "7206202004"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 73812,
+   "kd_dagri": "7206072023",
+   "nama_dagri": "Tanona",
+   "kd_bps": "7203010024",
+   "kemungkinan_kode_baru": [
+    "7206202003"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 73807,
+   "kd_dagri": "7206072024",
+   "nama_dagri": "Tanjung Harapan",
+   "kd_bps": "7203010019",
+   "kemungkinan_kode_baru": [
+    "7206202001"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 78655,
+   "kd_dagri": "7402361009",
+   "nama_dagri": "Watunggarandu",
+   "kd_bps": "7403091002",
+   "kemungkinan_kode_baru": []
+  },
+  {
+   "type": "DES",
+   "id": 79439,
+   "kd_dagri": "7405052028",
+   "nama_dagri": "Wonuakoa",
+   "kd_bps": "7405102005",
+   "kemungkinan_kode_baru": [
+    "7405242009"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 79380,
+   "kd_dagri": "7405072021",
+   "nama_dagri": "Ranowila",
+   "kd_bps": "7405081005",
+   "kemungkinan_kode_baru": [
+    "7405182006"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 79668,
+   "kd_dagri": "7407071011",
+   "nama_dagri": "Rukuwa",
+   "kd_bps": null,
+   "kemungkinan_kode_baru": []
+  },
+  {
+   "type": "DES",
+   "id": 82942,
+   "kd_dagri": "8105022006",
+   "nama_dagri": "Urung",
+   "kd_bps": "8107020026",
+   "kemungkinan_kode_baru": [
+    "8105162001"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 82947,
+   "kd_dagri": "8105022046",
+   "nama_dagri": "Kwawor Kecil Mata Ata",
+   "kd_bps": "8107020044",
+   "kemungkinan_kode_baru": []
+  },
+  {
+   "type": "DES",
+   "id": 82946,
+   "kd_dagri": "8105022047",
+   "nama_dagri": "Kwawor Kecil Mata Wawa",
+   "kd_bps": "8107020043",
+   "kemungkinan_kode_baru": []
+  },
+  {
+   "type": "DES",
+   "id": 82945,
+   "kd_dagri": "8105022048",
+   "nama_dagri": "Kwawor Besar Ena",
+   "kd_bps": "8107020042",
+   "kemungkinan_kode_baru": []
+  },
+  {
+   "type": "DES",
+   "id": 82944,
+   "kd_dagri": "8105022049",
+   "nama_dagri": "Kwawor Besar Witau",
+   "kd_bps": "8107020041",
+   "kemungkinan_kode_baru": []
+  },
+  {
+   "type": "DES",
+   "id": 82948,
+   "kd_dagri": "8105022050",
+   "nama_dagri": "Guli-guli",
+   "kd_bps": "8107020045",
+   "kemungkinan_kode_baru": [
+    "8105162006"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 82949,
+   "kd_dagri": "8105022051",
+   "nama_dagri": "Manggis",
+   "kd_bps": "8107020046",
+   "kemungkinan_kode_baru": [
+    "8105162007"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 82950,
+   "kd_dagri": "8105022052",
+   "nama_dagri": "Ainena",
+   "kd_bps": "8107020047",
+   "kemungkinan_kode_baru": [
+    "8105162008"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 82951,
+   "kd_dagri": "8105022053",
+   "nama_dagri": "Mugusinis",
+   "kd_bps": "8107020048",
+   "kemungkinan_kode_baru": [
+    "8105162009"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 82952,
+   "kd_dagri": "8105022054",
+   "nama_dagri": "Akatfadedo",
+   "kd_bps": "8107020049",
+   "kemungkinan_kode_baru": [
+    "8105162010"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85145,
+   "kd_dagri": "9202032019",
+   "nama_dagri": "Mokwam",
+   "kd_bps": "9105110028",
+   "kemungkinan_kode_baru": [
+    "9202322005"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85146,
+   "kd_dagri": "9202032020",
+   "nama_dagri": "Amber",
+   "kd_bps": "9105110029",
+   "kemungkinan_kode_baru": [
+    "9202322007"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85137,
+   "kd_dagri": "9202032021",
+   "nama_dagri": "Kwau",
+   "kd_bps": "9105110020",
+   "kemungkinan_kode_baru": [
+    "9202322004"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85140,
+   "kd_dagri": "9202032022",
+   "nama_dagri": "Syou",
+   "kd_bps": "9105110023",
+   "kemungkinan_kode_baru": [
+    "9202322006"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85141,
+   "kd_dagri": "9202032024",
+   "nama_dagri": "Mingre",
+   "kd_bps": "9105110024",
+   "kemungkinan_kode_baru": [
+    "9202322002"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85148,
+   "kd_dagri": "9202032025",
+   "nama_dagri": "Aiwow",
+   "kd_bps": "9105110031",
+   "kemungkinan_kode_baru": [
+    "9202322012"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85143,
+   "kd_dagri": "9202032026",
+   "nama_dagri": "Asarbey",
+   "kd_bps": "9105110026",
+   "kemungkinan_kode_baru": [
+    "9202322008"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85136,
+   "kd_dagri": "9202032027",
+   "nama_dagri": "Minoqbei",
+   "kd_bps": "9105110019",
+   "kemungkinan_kode_baru": [
+    "9202322009"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85147,
+   "kd_dagri": "9202032028",
+   "nama_dagri": "Bahamyenti",
+   "kd_bps": "9105110030",
+   "kemungkinan_kode_baru": [
+    "9202322010"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85139,
+   "kd_dagri": "9202032029",
+   "nama_dagri": "Figoud",
+   "kd_bps": "9105110022",
+   "kemungkinan_kode_baru": [
+    "9202322003"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85144,
+   "kd_dagri": "9202032030",
+   "nama_dagri": "Kipuwau",
+   "kd_bps": "9105110027",
+   "kemungkinan_kode_baru": [
+    "9202322011"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85142,
+   "kd_dagri": "9202032031",
+   "nama_dagri": "Duweibey",
+   "kd_bps": "9105110025",
+   "kemungkinan_kode_baru": [
+    "9202322001"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85151,
+   "kd_dagri": "9202042004",
+   "nama_dagri": "Aimasi",
+   "kd_bps": "9105120004",
+   "kemungkinan_kode_baru": [
+    "9202312008"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85152,
+   "kd_dagri": "9202042005",
+   "nama_dagri": "Udapi Hilir",
+   "kd_bps": "9105120005",
+   "kemungkinan_kode_baru": [
+    "9202312003"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85150,
+   "kd_dagri": "9202042006",
+   "nama_dagri": "Waseki Pop",
+   "kd_bps": "9105120003",
+   "kemungkinan_kode_baru": [
+    "9202312004"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85149,
+   "kd_dagri": "9202042007",
+   "nama_dagri": "Wasegi Indah",
+   "kd_bps": "9105120002",
+   "kemungkinan_kode_baru": [
+    "9202312002"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85157,
+   "kd_dagri": "9202042009",
+   "nama_dagri": "Bogor",
+   "kd_bps": "9105120010",
+   "kemungkinan_kode_baru": [
+    "9202312007"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85162,
+   "kd_dagri": "9202042011",
+   "nama_dagri": "Bedip Matoa",
+   "kd_bps": "9105120015",
+   "kemungkinan_kode_baru": [
+    "9202312010"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85158,
+   "kd_dagri": "9202042012",
+   "nama_dagri": "Kali Amin",
+   "kd_bps": "9105120011",
+   "kemungkinan_kode_baru": [
+    "9202312006"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85163,
+   "kd_dagri": "9202042013",
+   "nama_dagri": "Lismaungu",
+   "kd_bps": "9105120016",
+   "kemungkinan_kode_baru": [
+    "9202312009"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85159,
+   "kd_dagri": "9202042014",
+   "nama_dagri": "Uhyehebrig",
+   "kd_bps": "9105120012",
+   "kemungkinan_kode_baru": [
+    "9202312005"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85160,
+   "kd_dagri": "9202042015",
+   "nama_dagri": "Kerenu",
+   "kd_bps": "9105120013",
+   "kemungkinan_kode_baru": [
+    "9202312001"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85252,
+   "kd_dagri": "9202052003",
+   "nama_dagri": "Prafi Barat",
+   "kd_bps": "9105170008",
+   "kemungkinan_kode_baru": [
+    "9202332003"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85255,
+   "kd_dagri": "9202052004",
+   "nama_dagri": "Muara Prafi",
+   "kd_bps": "9105170011",
+   "kemungkinan_kode_baru": [
+    "9202332006"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85251,
+   "kd_dagri": "9202052006",
+   "nama_dagri": "Macuan",
+   "kd_bps": "9105170007",
+   "kemungkinan_kode_baru": [
+    "9202332004"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85250,
+   "kd_dagri": "9202052010",
+   "nama_dagri": "Makwan",
+   "kd_bps": "9105170006",
+   "kemungkinan_kode_baru": [
+    "9202332007"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85254,
+   "kd_dagri": "9202052011",
+   "nama_dagri": "Kali Merah",
+   "kd_bps": "9105170010",
+   "kemungkinan_kode_baru": [
+    "9202332002"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85253,
+   "kd_dagri": "9202052012",
+   "nama_dagri": "Meiforga",
+   "kd_bps": "9105170009",
+   "kemungkinan_kode_baru": [
+    "9202332005"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85264,
+   "kd_dagri": "9202052013",
+   "nama_dagri": "Sibuni",
+   "kd_bps": "9105170026",
+   "kemungkinan_kode_baru": [
+    "9202332001"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85247,
+   "kd_dagri": "9202052017",
+   "nama_dagri": "Merejemeg",
+   "kd_bps": "9105170003",
+   "kemungkinan_kode_baru": [
+    "9202342006"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85260,
+   "kd_dagri": "9202052018",
+   "nama_dagri": "Aurmios",
+   "kd_bps": "9105170016",
+   "kemungkinan_kode_baru": [
+    "9202342009"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85249,
+   "kd_dagri": "9202052024",
+   "nama_dagri": "Membowi",
+   "kd_bps": "9105170005",
+   "kemungkinan_kode_baru": [
+    "9202342003"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85278,
+   "kd_dagri": "9202052028",
+   "nama_dagri": "Meyof Ii",
+   "kd_bps": "9105170047",
+   "kemungkinan_kode_baru": [
+    "9202342002"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85269,
+   "kd_dagri": "9202052030",
+   "nama_dagri": "Moubja",
+   "kd_bps": "9105170036",
+   "kemungkinan_kode_baru": [
+    "9202342001"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85268,
+   "kd_dagri": "9202052031",
+   "nama_dagri": "Ririnfos",
+   "kd_bps": "9105170035",
+   "kemungkinan_kode_baru": [
+    "9202342004"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85274,
+   "kd_dagri": "9202052032",
+   "nama_dagri": "Muara Wariori",
+   "kd_bps": "9105170042",
+   "kemungkinan_kode_baru": [
+    "9202342010"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85265,
+   "kd_dagri": "9202052035",
+   "nama_dagri": "Meyeruk",
+   "kd_bps": "9105170032",
+   "kemungkinan_kode_baru": [
+    "9202342008"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85203,
+   "kd_dagri": "9202052036",
+   "nama_dagri": "Inyei",
+   "kd_bps": "9105143024",
+   "kemungkinan_kode_baru": [
+    "9202352010"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85271,
+   "kd_dagri": "9202052039",
+   "nama_dagri": "Aska",
+   "kd_bps": "9105170039",
+   "kemungkinan_kode_baru": [
+    "9202332010"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85272,
+   "kd_dagri": "9202052040",
+   "nama_dagri": "Mantedi",
+   "kd_bps": "9105170040",
+   "kemungkinan_kode_baru": [
+    "9202332009"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85267,
+   "kd_dagri": "9202052042",
+   "nama_dagri": "Wariori Indah",
+   "kd_bps": "9105170034",
+   "kemungkinan_kode_baru": [
+    "9202342005"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85277,
+   "kd_dagri": "9202052045",
+   "nama_dagri": "Urey",
+   "kd_bps": "9105170045",
+   "kemungkinan_kode_baru": [
+    "9202332008"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85266,
+   "kd_dagri": "9202052046",
+   "nama_dagri": "Wamfoura",
+   "kd_bps": "9105170033",
+   "kemungkinan_kode_baru": [
+    "9202342007"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85195,
+   "kd_dagri": "9202142002",
+   "nama_dagri": "Mandopi",
+   "kd_bps": "9105143014",
+   "kemungkinan_kode_baru": [
+    "9202352002"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85196,
+   "kd_dagri": "9202142003",
+   "nama_dagri": "Mubri",
+   "kd_bps": "9105143015",
+   "kemungkinan_kode_baru": [
+    "9202352003"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85197,
+   "kd_dagri": "9202142005",
+   "nama_dagri": "Teluk Mubri",
+   "kd_bps": "9105143016",
+   "kemungkinan_kode_baru": [
+    "9202352004"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85198,
+   "kd_dagri": "9202142006",
+   "nama_dagri": "Meyes",
+   "kd_bps": "9105143017",
+   "kemungkinan_kode_baru": [
+    "9202352005"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85200,
+   "kd_dagri": "9202142010",
+   "nama_dagri": "Warbefor",
+   "kd_bps": "9105143019",
+   "kemungkinan_kode_baru": [
+    "9202352007"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85199,
+   "kd_dagri": "9202142012",
+   "nama_dagri": "Inya",
+   "kd_bps": "9105143018",
+   "kemungkinan_kode_baru": [
+    "9202352006"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85202,
+   "kd_dagri": "9202142016",
+   "nama_dagri": "Singgimeba",
+   "kd_bps": "9105143021",
+   "kemungkinan_kode_baru": [
+    "9202352009"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85201,
+   "kd_dagri": "9202142021",
+   "nama_dagri": "Yonggam",
+   "kd_bps": "9105143020",
+   "kemungkinan_kode_baru": [
+    "9202352008"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85194,
+   "kd_dagri": "9202142023",
+   "nama_dagri": "Mubraidiba",
+   "kd_bps": "9105143013",
+   "kemungkinan_kode_baru": [
+    "9202352001"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 87890,
+   "kd_dagri": "9302032004",
+   "nama_dagri": "Jetetkun",
+   "kd_bps": "9502200005",
+   "kemungkinan_kode_baru": []
+  },
+  {
+   "type": "DES",
+   "id": 87879,
+   "kd_dagri": "9302172002",
+   "nama_dagri": "Upyetetko",
+   "kd_bps": "9502190003",
+   "kemungkinan_kode_baru": [
+    "9302032010"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 88171,
+   "kd_dagri": "9304072010",
+   "nama_dagri": "Waijens",
+   "kd_bps": "9504041009",
+   "kemungkinan_kode_baru": [
+    "9304092010"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 88174,
+   "kd_dagri": "9304072011",
+   "nama_dagri": "Bumu",
+   "kd_bps": "9504041016",
+   "kemungkinan_kode_baru": [
+    "9304092011"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 88175,
+   "kd_dagri": "9304072012",
+   "nama_dagri": "Kapayap Satu",
+   "kd_bps": "9504041019",
+   "kemungkinan_kode_baru": [
+    "9304092012"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 88176,
+   "kd_dagri": "9304072013",
+   "nama_dagri": "Kapayap Dua",
+   "kd_bps": "9504041020",
+   "kemungkinan_kode_baru": [
+    "9304092013"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 88249,
+   "kd_dagri": "9304082007",
+   "nama_dagri": "Tomor",
+   "kd_bps": null,
+   "kemungkinan_kode_baru": []
+  },
+  {
+   "type": "DES",
+   "id": 88168,
+   "kd_dagri": "9304232008",
+   "nama_dagri": "Sipanap",
+   "kd_bps": "9504041006",
+   "kemungkinan_kode_baru": [
+    "9304092014"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 91791,
+   "kd_dagri": "9503012022",
+   "nama_dagri": "Wakunyama",
+   "kd_bps": "9707360011",
+   "kemungkinan_kode_baru": [
+    "9503192022"
+   ]
+  },
+  {
+   "type": "DES",
+   "id": 85519,
+   "kd_dagri": "9603152006",
+   "nama_dagri": "Saupapir",
+   "kd_bps": null,
+   "kemungkinan_kode_baru": []
+  },
+  {
+   "type": "DES",
+   "id": 85604,
+   "kd_dagri": "9603181001",
+   "nama_dagri": "Waisai",
+   "kd_bps": null,
+   "kemungkinan_kode_baru": []
+  },
+  {
+   "type": "DES",
+   "id": 85605,
+   "kd_dagri": "9603181002",
+   "nama_dagri": "Sapordanco",
+   "kd_bps": null,
+   "kemungkinan_kode_baru": []
+  },
+  {
+   "type": "DES",
+   "id": 85606,
+   "kd_dagri": "9603181003",
+   "nama_dagri": "Bonkawir",
+   "kd_bps": null,
+   "kemungkinan_kode_baru": []
+  },
+  {
+   "type": "DES",
+   "id": 85607,
+   "kd_dagri": "9603181004",
+   "nama_dagri": "Warmasen",
+   "kd_bps": null,
+   "kemungkinan_kode_baru": []
+  }
+ ],
+ "renamed_or_respelled": [
+  {
+   "type": "KAB",
+   "kd_dagri": "1101",
+   "nama_lama": "Kab. Aceh Selatan",
+   "nama_2025": "Kabupaten Aceh Selatan"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1101052003",
+   "nama_lama": "Ie DI",
+   "nama_2025": "Ie Dingen"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "110110",
+   "nama_lama": "Pasi Raja",
+   "nama_2025": "Pasie Raja"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1101142006",
+   "nama_lama": "Lawe Buluh DI",
+   "nama_2025": "Lawe Buluh Didi"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1102",
+   "nama_lama": "Kab. Aceh Tenggara",
+   "nama_2025": "Kabupaten Aceh Tenggara"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1102032002",
+   "nama_lama": "Kisam",
+   "nama_2025": "Kuta Buluh"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1102132002",
+   "nama_lama": "Ranto DI",
+   "nama_2025": "Ranto Dior"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1103",
+   "nama_lama": "Kab. Aceh Timur",
+   "nama_2025": "Kabupaten Aceh Timur"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1103022030",
+   "nama_lama": "Bukit DI",
+   "nama_2025": "Bukit Dindeng"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1104",
+   "nama_lama": "Kab. Aceh Tengah",
+   "nama_2025": "Kabupaten Aceh Tengah"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1105",
+   "nama_lama": "Kab. Aceh Barat",
+   "nama_2025": "Kabupaten Aceh Barat"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1106",
+   "nama_lama": "Kab. Aceh Besar",
+   "nama_2025": "Kabupaten Aceh Besar"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1106052011",
+   "nama_lama": "Bak DI",
+   "nama_2025": "Bak Dilip"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1107",
+   "nama_lama": "Kab. Pidie",
+   "nama_2025": "Kabupaten Pidie"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1107072026",
+   "nama_lama": "Mesjid DI",
+   "nama_2025": "Mesjid Dijiem"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1107122002",
+   "nama_lama": "Tgk DI",
+   "nama_2025": "Tgk Dilaweueng"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1107142046",
+   "nama_lama": "Mesjid Gogo",
+   "nama_2025": "Mesjid Gogos"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1107242013",
+   "nama_lama": "DI",
+   "nama_2025": "Didoh"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1108",
+   "nama_lama": "Kab. Aceh Utara",
+   "nama_2025": "Kabupaten Aceh Utara"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1108122017",
+   "nama_lama": "Teungku DI",
+   "nama_2025": "Teungku Dibalee"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "110814",
+   "nama_lama": "T. Jambo Aye",
+   "nama_2025": "Tanah Jambo Aye"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "110822",
+   "nama_lama": "Simpang Kramat",
+   "nama_2025": "Simpang Keuramat"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "110824",
+   "nama_lama": "Pirak Timur",
+   "nama_2025": "Pirak Timu"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "110825",
+   "nama_lama": "Geuredong Pase",
+   "nama_2025": "Geureudong Pase"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1109",
+   "nama_lama": "Kab. Simeulue",
+   "nama_2025": "Kabupaten Simeulue"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1109012013",
+   "nama_lama": "DI",
+   "nama_2025": "Dihit"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1109042012",
+   "nama_lama": "Air DI",
+   "nama_2025": "Air Dingin"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1110",
+   "nama_lama": "Kab. Aceh Singkil",
+   "nama_2025": "Kabupaten Aceh Singkil"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1111",
+   "nama_lama": "Kab. Bireuen",
+   "nama_2025": "Kabupaten Bireuen"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1111092005",
+   "nama_lama": "Juli Tgk DI",
+   "nama_2025": "Juli Tgk Dilampoh"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1111132006",
+   "nama_lama": "Bireuen Meunasah Tgk DI",
+   "nama_2025": "Bireuen Meunasah Tgk Digadong"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1112",
+   "nama_lama": "Kab. Aceh Barat Daya",
+   "nama_2025": "Kabupaten Aceh Barat Daya"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1113",
+   "nama_lama": "Kab. Gayo Lues",
+   "nama_2025": "Kabupaten Gayo Lues"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1114",
+   "nama_lama": "Kab. Aceh Jaya",
+   "nama_2025": "Kabupaten Aceh Jaya"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1115",
+   "nama_lama": "Kab. Nagan Raya",
+   "nama_2025": "Kabupaten Nagan Raya"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1115032020",
+   "nama_lama": "Cot DI",
+   "nama_2025": "Cot Dirui"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1116",
+   "nama_lama": "Kab. Aceh Tamiang",
+   "nama_2025": "Kabupaten Aceh Tamiang"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1117",
+   "nama_lama": "Kab. Bener Meriah",
+   "nama_2025": "Kabupaten Bener Meriah"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1118",
+   "nama_lama": "Kab. Pidie Jaya",
+   "nama_2025": "Kabupaten Pidie Jaya"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1201",
+   "nama_lama": "Kab. Tapanuli Tengah",
+   "nama_2025": "Kabupaten Tapanuli Tengah"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1202",
+   "nama_lama": "Kab. Tapanuli Utara",
+   "nama_2025": "Kabupaten Tapanuli Utara"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1203",
+   "nama_lama": "Kab. Tapanuli Selatan",
+   "nama_2025": "Kabupaten Tapanuli Selatan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1204",
+   "nama_lama": "Kab. Nias",
+   "nama_2025": "Kabupaten Nias"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1204052021",
+   "nama_lama": "DI",
+   "nama_2025": "Dima"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1205",
+   "nama_lama": "Kab. Langkat",
+   "nama_2025": "Kabupaten Langkat"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1206",
+   "nama_lama": "Kab. Karo",
+   "nama_2025": "Kabupaten Karo"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1207",
+   "nama_lama": "Kab. Deli Serdang",
+   "nama_2025": "Kabupaten Deli Serdang"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "120708",
+   "nama_lama": "Stm Hilir",
+   "nama_2025": "Sinembah Tanjung Muda Hilir"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "120720",
+   "nama_lama": "Stm Hulu",
+   "nama_2025": "Sinembah Tanjung Muda Hulu"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1207232007",
+   "nama_lama": "Sumber Melati DI",
+   "nama_2025": "Sumber Melati Diski"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1208",
+   "nama_lama": "Kab. Simalungun",
+   "nama_2025": "Kabupaten Simalungun"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1208032007",
+   "nama_lama": "Huta DI",
+   "nama_2025": "Huta Dipar"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1208122008",
+   "nama_lama": "Parhundalian Jawa DI",
+   "nama_2025": "Parhundalian Jawa Dipar"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "120826",
+   "nama_lama": "Dolok Silou",
+   "nama_2025": "Dolok Silao"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1209",
+   "nama_lama": "Kab. Asahan",
+   "nama_2025": "Kabupaten Asahan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1210",
+   "nama_lama": "Kab. Labuhanbatu",
+   "nama_2025": "Kabupaten Labuhanbatu"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1211",
+   "nama_lama": "Kab. Dairi",
+   "nama_2025": "Kabupaten Dairi"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1212",
+   "nama_lama": "Kab. Toba",
+   "nama_2025": "Kabupaten Toba"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1212242010",
+   "nama_lama": "Bius Gu Barat",
+   "nama_2025": "Lumban Sirait Gu"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1213",
+   "nama_lama": "Kab. Mandailing Natal",
+   "nama_2025": "Kabupaten Mandailing Natal"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1214",
+   "nama_lama": "Kab. Nias Selatan",
+   "nama_2025": "Kabupaten Nias Selatan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1215",
+   "nama_lama": "Kab. Pakpak Bharat",
+   "nama_2025": "Kabupaten Pakpak Bharat"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1216",
+   "nama_lama": "Kab. Humbang Hasundutan",
+   "nama_2025": "Kabupaten Humbang Hasundutan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1217",
+   "nama_lama": "Kab. Samosir",
+   "nama_2025": "Kabupaten Samosir"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1218",
+   "nama_lama": "Kab. Serdang Bedagai",
+   "nama_2025": "Kabupaten Serdang Bedagai"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1219",
+   "nama_lama": "Kab. Batu Bara",
+   "nama_2025": "Kabupaten Batu Bara"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1220",
+   "nama_lama": "Kab. Padang Lawas Utara",
+   "nama_2025": "Kabupaten Padang Lawas Utara"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1221",
+   "nama_lama": "Kab. Padang Lawas",
+   "nama_2025": "Kabupaten Padang Lawas"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1221042016",
+   "nama_lama": "Suro DI",
+   "nama_2025": "Suro Dingin"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1222",
+   "nama_lama": "Kab. Labuhanbatu Selatan",
+   "nama_2025": "Kabupaten Labuhanbatu Selatan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1223",
+   "nama_lama": "Kab. Labuhanbatu Utara",
+   "nama_2025": "Kabupaten Labuhanbatu Utara"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1224",
+   "nama_lama": "Kab. Nias Utara",
+   "nama_2025": "Kabupaten Nias Utara"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1225",
+   "nama_lama": "Kab. Nias Barat",
+   "nama_2025": "Kabupaten Nias Barat"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1277",
+   "nama_lama": "Kota Padang Sidempuan",
+   "nama_2025": "Kota Padangsidimpuan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1301",
+   "nama_lama": "Kab. Pesisir Selatan",
+   "nama_2025": "Kabupaten Pesisir Selatan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1302",
+   "nama_lama": "Kab. Solok",
+   "nama_2025": "Kabupaten Solok"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1302042004",
+   "nama_lama": "Aie DI",
+   "nama_2025": "Aie Dingin"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1302082005",
+   "nama_lama": "DI",
+   "nama_2025": "Dilam"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "130212",
+   "nama_lama": "X Koto DI",
+   "nama_2025": "X Koto Diatas"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1303",
+   "nama_lama": "Kab. Sijunjung",
+   "nama_2025": "Kabupaten Sijunjung"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "130307",
+   "nama_lama": "Lubuak Tarok",
+   "nama_2025": "Lubuk Tarok"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1304",
+   "nama_lama": "Kab. Tanah Datar",
+   "nama_2025": "Kabupaten Tanah Datar"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1305",
+   "nama_lama": "Kab. Padang Pariaman",
+   "nama_2025": "Kabupaten Padang Pariaman"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "130501",
+   "nama_lama": "Lubuk Alung",
+   "nama_2025": "Lubuak Aluang"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "130504",
+   "nama_lama": "2 X 11 Enam Lingkuang",
+   "nama_2025": "2 x 11 Anam Lingkuang"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "130505",
+   "nama_lama": "Vii Koto Sungai Sarik",
+   "nama_2025": "VII Koto"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "130506",
+   "nama_lama": "V Koto Kampung Dalam",
+   "nama_2025": "V Koto"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "130507",
+   "nama_lama": "Sungai Garingging",
+   "nama_2025": "Sungai Garinggiang"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "130509",
+   "nama_lama": "Iv Koto Aur Malintang",
+   "nama_2025": "IV Koto Aua Malintang"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "130512",
+   "nama_lama": "Padang Sago",
+   "nama_2025": "VII Koto Padang Sago"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "130516",
+   "nama_lama": "Patamuan",
+   "nama_2025": "Koto Patamuan"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "130517",
+   "nama_lama": "Enam Lingkung",
+   "nama_2025": "Anam Lingkuang"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1306",
+   "nama_lama": "Kab. Agam",
+   "nama_2025": "Kabupaten Agam"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1307",
+   "nama_lama": "Kab. Lima Puluh Kota",
+   "nama_2025": "Kabupaten Lima Puluh Kota"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1308",
+   "nama_lama": "Kab. Pasaman",
+   "nama_2025": "Kabupaten Pasaman"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1309",
+   "nama_lama": "Kab. Kepulauan Mentawai",
+   "nama_2025": "Kabupaten Kepulauan Mentawai"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1310",
+   "nama_lama": "Kab. Dharmasraya",
+   "nama_2025": "Kabupaten Dharmasraya"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1310052003",
+   "nama_lama": "Koto Nan Empat DI",
+   "nama_2025": "Koto Nan Empat Dibawuh"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1311",
+   "nama_lama": "Kab. Solok Selatan",
+   "nama_2025": "Kabupaten Solok Selatan"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "131103",
+   "nama_lama": "Koto Parik Gadang DI",
+   "nama_2025": "Koto Parik Gadang Diateh"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1311042004",
+   "nama_lama": "Padang Air DI",
+   "nama_2025": "Padang Air Dingin"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1312",
+   "nama_lama": "Kab. Pasaman Barat",
+   "nama_2025": "Kabupaten Pasaman Barat"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1373011006",
+   "nama_lama": "Aia DI",
+   "nama_2025": "Aia Dingin"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1375011001",
+   "nama_lama": "Tarok DI",
+   "nama_2025": "Tarok Dipo"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1376021034",
+   "nama_lama": "Tigo Koto DI",
+   "nama_2025": "Tigo Koto Dibaruah"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1376021035",
+   "nama_lama": "Tigo Koto DI",
+   "nama_2025": "Tigo Koto Diate"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1376021036",
+   "nama_lama": "Ikua Koto DI",
+   "nama_2025": "Ikua Koto Dibalai"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1376021038",
+   "nama_lama": "Kapalo Koto DI",
+   "nama_2025": "Kapalo Koto Dibalai"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1401",
+   "nama_lama": "Kab. Kampar",
+   "nama_2025": "Kabupaten Kampar"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1402",
+   "nama_lama": "Kab. Indragiri Hulu",
+   "nama_2025": "Kabupaten Indragiri Hulu"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1402011011",
+   "nama_lama": "Kmp Besar Seberang",
+   "nama_2025": "Kampung Besar Seberang"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1402041007",
+   "nama_lama": "Air Molek",
+   "nama_2025": "Air Molek I"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "140206",
+   "nama_lama": "Siberida",
+   "nama_2025": "Seberida"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "140208",
+   "nama_lama": "Batang Gangsal",
+   "nama_2025": "Batang Gansal"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1402082002",
+   "nama_lama": "Rantai Langsat",
+   "nama_2025": "Rantau Langsat"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1402132001",
+   "nama_lama": "Tujuh Buah Tangga",
+   "nama_2025": "Talang Tujuh Buah Tangga"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1403",
+   "nama_lama": "Kab. Bengkalis",
+   "nama_2025": "Kabupaten Bengkalis"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1404",
+   "nama_lama": "Kab. Indragiri Hilir",
+   "nama_2025": "Kabupaten Indragiri Hilir"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1405",
+   "nama_lama": "Kab. Pelalawan",
+   "nama_2025": "Kabupaten Pelalawan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1406",
+   "nama_lama": "Kab. Rokan Hulu",
+   "nama_2025": "Kabupaten Rokan Hulu"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1406062004",
+   "nama_lama": "Muara DI",
+   "nama_2025": "Muara Dilam"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1407",
+   "nama_lama": "Kab. Rokan Hilir",
+   "nama_2025": "Kabupaten Rokan Hilir"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1408",
+   "nama_lama": "Kab. Siak",
+   "nama_2025": "Kabupaten Siak"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1409",
+   "nama_lama": "Kab. Kuantan Singingi",
+   "nama_2025": "Kabupaten Kuantan Singingi"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1410",
+   "nama_lama": "Kab. Kepulauan Meranti",
+   "nama_2025": "Kabupaten Kepulauan Meranti"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1501",
+   "nama_lama": "Kab. Kerinci",
+   "nama_2025": "Kabupaten Kerinci"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1501052002",
+   "nama_lama": "Baru Semurup",
+   "nama_2025": "Koto Baru Semurup"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1501172018",
+   "nama_lama": "Tebat Ijuk DI",
+   "nama_2025": "Tebat Ijuk Dili"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1502",
+   "nama_lama": "Kab. Merangin",
+   "nama_2025": "Kabupaten Merangin"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1502051003",
+   "nama_lama": "Pasar R. Panjang",
+   "nama_2025": "Pasar Rantau Panjang"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1502051036",
+   "nama_lama": "Ps.baru Rantau",
+   "nama_2025": "Pasar Baru Rantau"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1502092001",
+   "nama_lama": "Nilo DI",
+   "nama_2025": "Nilo Dingin"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1502122006",
+   "nama_lama": "Kedarasan Panjang",
+   "nama_2025": "Kederasan Panjang"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1502132005",
+   "nama_lama": "Simpang L. Merangin",
+   "nama_2025": "Simpang Limbur Merangin"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1503",
+   "nama_lama": "Kab. Sarolangun",
+   "nama_2025": "Kabupaten Sarolangun"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1504",
+   "nama_lama": "Kab. Batanghari",
+   "nama_2025": "Kabupaten Batanghari"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1505",
+   "nama_lama": "Kab. Muaro Jambi",
+   "nama_2025": "Kabupaten Muaro Jambi"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1506",
+   "nama_lama": "Kab. Tanjung Jabung Barat",
+   "nama_2025": "Kabupaten Tanjung Jabung Barat"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1507",
+   "nama_lama": "Kab. Tanjung Jabung Timur",
+   "nama_2025": "Kabupaten Tanjung Jabung Timur"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1508",
+   "nama_lama": "Kab. Bungo",
+   "nama_2025": "Kabupaten Bungo"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1509",
+   "nama_lama": "Kab. Tebo",
+   "nama_2025": "Kabupaten Tebo"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1509092006",
+   "nama_lama": "Lubuk Mandrasah Ulu",
+   "nama_2025": "Lubuk Mandarsah Ulu"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1572032001",
+   "nama_lama": "Kampung DI",
+   "nama_2025": "Kampung Diilir"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1572032009",
+   "nama_lama": "Dusun DI",
+   "nama_2025": "Dusun Diilir"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1572032011",
+   "nama_lama": "Koto DI",
+   "nama_2025": "Koto Dian"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1601",
+   "nama_lama": "Kab. Ogan Komering Ulu",
+   "nama_2025": "Kabupaten Ogan Komering Ulu"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1602",
+   "nama_lama": "Kab. Ogan Komering Ilir",
+   "nama_2025": "Kabupaten Ogan Komering Ilir"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1603",
+   "nama_lama": "Kab. Muara Enim",
+   "nama_2025": "Kabupaten Muara Enim"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1604",
+   "nama_lama": "Kab. Lahat",
+   "nama_2025": "Kabupaten Lahat"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1605",
+   "nama_lama": "Kab. Musi Rawas",
+   "nama_2025": "Kabupaten Musi Rawas"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1606",
+   "nama_lama": "Kab. Musi Banyuasin",
+   "nama_2025": "Kabupaten Musi Banyuasin"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "160613",
+   "nama_lama": "Lawang Wetan",
+   "nama_2025": "Lawan Wetan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1607",
+   "nama_lama": "Kab. Banyuasin",
+   "nama_2025": "Kabupaten Banyuasin"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1607102020",
+   "nama_lama": "Sungai Rengat Murni",
+   "nama_2025": "Sungai Rengit Murni"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1608",
+   "nama_lama": "Kab. Ogan Komering Ulu Timur",
+   "nama_2025": "Kabupaten Ogan Komering Ulu Timur"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1609",
+   "nama_lama": "Kab. Ogan Komering Ulu Selatan",
+   "nama_2025": "Kabupaten Ogan Komering Ulu Selatan"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "160918",
+   "nama_lama": "Tiga DI",
+   "nama_2025": "Tiga Dihaji"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1610",
+   "nama_lama": "Kab. Ogan Ilir",
+   "nama_2025": "Kabupaten Ogan Ilir"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1611",
+   "nama_lama": "Kab. Empat Lawang",
+   "nama_2025": "Kabupaten Empat Lawang"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1612",
+   "nama_lama": "Kab. Penukal Abab Lematang Ilir",
+   "nama_2025": "Kabupaten Penukal Abab Lematang Ilir"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1613",
+   "nama_lama": "Kab. Musi Rawas Utara",
+   "nama_2025": "Kabupaten Musi Rawas Utara"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1613052007",
+   "nama_lama": "Karang Dapo Ii",
+   "nama_2025": "Karang Dapo I"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1672031024",
+   "nama_lama": "Burung DI",
+   "nama_2025": "Burung Dinang"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1672041018",
+   "nama_lama": "Prahu DI",
+   "nama_2025": "Prahu Dipo"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1672041020",
+   "nama_lama": "Kance DI",
+   "nama_2025": "Kance Diwe"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1701",
+   "nama_lama": "Kab. Bengkulu Selatan",
+   "nama_2025": "Kabupaten Bengkulu Selatan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1702",
+   "nama_lama": "Kab. Rejang Lebong",
+   "nama_2025": "Kabupaten Rejang Lebong"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1702082009",
+   "nama_lama": "Air DI",
+   "nama_2025": "Air Dingin"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1703",
+   "nama_lama": "Kab. Bengkulu Utara",
+   "nama_2025": "Kabupaten Bengkulu Utara"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1704",
+   "nama_lama": "Kab. Kaur",
+   "nama_2025": "Kabupaten Kaur"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1704052011",
+   "nama_lama": "Air DI",
+   "nama_2025": "Air Dingin"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1705",
+   "nama_lama": "Kab. Seluma",
+   "nama_2025": "Kabupaten Seluma"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1706",
+   "nama_lama": "Kab. Muko Muko",
+   "nama_2025": "Kabupaten Mukomuko"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1706112005",
+   "nama_lama": "Pauh Tarenja",
+   "nama_2025": "Pauh Terenja"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "170613",
+   "nama_lama": "Air Majunto",
+   "nama_2025": "Air Manjunto"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "170614",
+   "nama_lama": "Air DI",
+   "nama_2025": "Air Dikit"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1706142002",
+   "nama_lama": "Air DI",
+   "nama_2025": "Air Dikit"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1707",
+   "nama_lama": "Kab. Lebong",
+   "nama_2025": "Kabupaten Lebong"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1707052012",
+   "nama_lama": "Teluk DI",
+   "nama_2025": "Teluk Dien"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "1707082008",
+   "nama_lama": "Tabeak DI",
+   "nama_2025": "Tabeak Dipoa"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1708",
+   "nama_lama": "Kab. Kepahiang",
+   "nama_2025": "Kabupaten Kepahiang"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1709",
+   "nama_lama": "Kab. Bengkulu Tengah",
+   "nama_2025": "Kabupaten Bengkulu Tengah"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1801",
+   "nama_lama": "Kab. Lampung Selatan",
+   "nama_2025": "Kabupaten Lampung Selatan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1802",
+   "nama_lama": "Kab. Lampung Tengah",
+   "nama_2025": "Kabupaten Lampung Tengah"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "180217",
+   "nama_lama": "Way Pangubuan",
+   "nama_2025": "Way Pengubuan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1803",
+   "nama_lama": "Kab. Lampung Utara",
+   "nama_2025": "Kabupaten Lampung Utara"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1804",
+   "nama_lama": "Kab. Lampung Barat",
+   "nama_2025": "Kabupaten Lampung Barat"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1805",
+   "nama_lama": "Kab. Tulang Bawang",
+   "nama_2025": "Kabupaten Tulang Bawang"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1806",
+   "nama_lama": "Kab. Tanggamus",
+   "nama_2025": "Kabupaten Tanggamus"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1807",
+   "nama_lama": "Kab. Lampung Timur",
+   "nama_2025": "Kabupaten Lampung Timur"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1808",
+   "nama_lama": "Kab. Way Kanan",
+   "nama_2025": "Kabupaten Way Kanan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1809",
+   "nama_lama": "Kab. Pesawaran",
+   "nama_2025": "Kabupaten Pesawaran"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1810",
+   "nama_lama": "Kab. Pringsewu",
+   "nama_2025": "Kabupaten Pringsewu"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1811",
+   "nama_lama": "Kab. Mesuji",
+   "nama_2025": "Kabupaten Mesuji"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1812",
+   "nama_lama": "Kab. Tulang Bawang Barat",
+   "nama_2025": "Kabupaten Tulang Bawang Barat"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1813",
+   "nama_lama": "Kab. Pesisir Barat",
+   "nama_2025": "Kabupaten Pesisir Barat"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1901",
+   "nama_lama": "Kab. Bangka",
+   "nama_2025": "Kabupaten Bangka"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1902",
+   "nama_lama": "Kab. Belitung",
+   "nama_2025": "Kabupaten Belitung"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1903",
+   "nama_lama": "Kab. Bangka Selatan",
+   "nama_2025": "Kabupaten Bangka Selatan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1904",
+   "nama_lama": "Kab. Bangka Tengah",
+   "nama_2025": "Kabupaten Bangka Tengah"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1905",
+   "nama_lama": "Kab. Bangka Barat",
+   "nama_2025": "Kabupaten Bangka Barat"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "1906",
+   "nama_lama": "Kab. Belitung Timur",
+   "nama_2025": "Kabupaten Belitung Timur"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "2101",
+   "nama_lama": "Kab. Bintan",
+   "nama_2025": "Kabupaten Bintan"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "210110",
+   "nama_lama": "Telok Sebong",
+   "nama_2025": "Teluk Sebong"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "2102",
+   "nama_lama": "Kab. Karimun",
+   "nama_2025": "Kabupaten Karimun"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "2103",
+   "nama_lama": "Kab. Natuna",
+   "nama_2025": "Kabupaten Natuna"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "2104",
+   "nama_lama": "Kab. Lingga",
+   "nama_2025": "Kabupaten Lingga"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "2105",
+   "nama_lama": "Kab. Kepulauan Anambas",
+   "nama_2025": "Kabupaten Kepulauan Anambas"
+  },
+  {
+   "type": "PRO",
+   "kd_dagri": "31",
+   "nama_lama": "DKI Jakarta",
+   "nama_2025": "Daerah Khusus Ibukota Jakarta"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3101",
+   "nama_lama": "Kab. Adm. Kep. Seribu",
+   "nama_2025": "Kabupaten Administrasi Kepulauan Seribu"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3171",
+   "nama_lama": "Kota Adm. Jakarta Pusat",
+   "nama_2025": "Kota Administrasi Jakarta Pusat"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3172",
+   "nama_lama": "Kota Adm. Jakarta Utara",
+   "nama_2025": "Kota Administrasi Jakarta Utara"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3173",
+   "nama_lama": "Kota Adm. Jakarta Barat",
+   "nama_2025": "Kota Administrasi Jakarta Barat"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3174",
+   "nama_lama": "Kota Adm. Jakarta Selatan",
+   "nama_2025": "Kota Administrasi Jakarta Selatan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3175",
+   "nama_lama": "Kota Adm. Jakarta Timur",
+   "nama_2025": "Kota Administrasi Jakarta Timur"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3201",
+   "nama_lama": "Kab. Bogor",
+   "nama_2025": "Kabupaten Bogor"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3201152010",
+   "nama_lama": "Cihideunghilir",
+   "nama_2025": "Cihideung Ilir"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3201332008",
+   "nama_lama": "Cihoe",
+   "nama_2025": "Cihowe"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3201352004",
+   "nama_lama": "Cipayung",
+   "nama_2025": "Sipayung"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3202",
+   "nama_lama": "Kab. Sukabumi",
+   "nama_2025": "Kabupaten Sukabumi"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3203",
+   "nama_lama": "Kab. Cianjur",
+   "nama_2025": "Kabupaten Cianjur"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "320306",
+   "nama_lama": "Bojongpicung",
+   "nama_2025": "Bonjogpicung"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "320318",
+   "nama_lama": "Pagelaran",
+   "nama_2025": "Pagelarang"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "320320",
+   "nama_lama": "Cibinong",
+   "nama_2025": "Cubinong"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3204",
+   "nama_lama": "Kab. Bandung",
+   "nama_2025": "Kabupaten Bandung"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3205",
+   "nama_lama": "Kab. Garut",
+   "nama_2025": "Kabupaten Garut"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3205322003",
+   "nama_lama": "Jayabaya",
+   "nama_2025": "Jagabaya"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "320538",
+   "nama_lama": "Bl. Limbangan",
+   "nama_2025": "Limbangan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3206",
+   "nama_lama": "Kab. Tasikmalaya",
+   "nama_2025": "Kabupaten Tasikmalaya"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3206372002",
+   "nama_lama": "DI",
+   "nama_2025": "Dirgahayu"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3207",
+   "nama_lama": "Kab. Ciamis",
+   "nama_2025": "Kabupaten Ciamis"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3208",
+   "nama_lama": "Kab. Kuningan",
+   "nama_2025": "Kabupaten Kuningan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3209",
+   "nama_lama": "Kab. Cirebon",
+   "nama_2025": "Kabupaten Cirebon"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "320922",
+   "nama_lama": "Kapetakan",
+   "nama_2025": "Kepetakan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3210",
+   "nama_lama": "Kab. Majalengka",
+   "nama_2025": "Kabupaten Majalengka"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3211",
+   "nama_lama": "Kab. Sumedang",
+   "nama_2025": "Kabupaten Sumedang"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3211012002",
+   "nama_lama": "Ganjaresik",
+   "nama_2025": "Ganjarresik"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3211022001",
+   "nama_lama": "Sirnasari",
+   "nama_2025": "Jatinunggal"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3211082007",
+   "nama_lama": "Pasirengit",
+   "nama_2025": "Pasireungit"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3212",
+   "nama_lama": "Kab. Indramayu",
+   "nama_2025": "Kabupaten Indramayu"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3213",
+   "nama_lama": "Kab. Subang",
+   "nama_2025": "Kabupaten Subang"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3214",
+   "nama_lama": "Kab. Purwakarta",
+   "nama_2025": "Kabupaten Purwakarta"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3214042004",
+   "nama_lama": "Lingarsari",
+   "nama_2025": "Linggarsari"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3215",
+   "nama_lama": "Kab. Karawang",
+   "nama_2025": "Kabupaten Karawang"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3216",
+   "nama_lama": "Kab. Bekasi",
+   "nama_2025": "Kabupaten Bekasi"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3217",
+   "nama_lama": "Kab. Bandung Barat",
+   "nama_2025": "Kabupaten Bandung Barat"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3218",
+   "nama_lama": "Kab. Pangandaran",
+   "nama_2025": "Kabupaten Pangandaran"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3273231004",
+   "nama_lama": "Mekarmulya",
+   "nama_2025": "Mekar Jaya"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3301",
+   "nama_lama": "Kab. Cilacap",
+   "nama_2025": "Kabupaten Cilacap"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3302",
+   "nama_lama": "Kab. Banyumas",
+   "nama_2025": "Kabupaten Banyumas"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3303",
+   "nama_lama": "Kab. Purbalingga",
+   "nama_2025": "Kabupaten Purbalingga"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3304",
+   "nama_lama": "Kab. Banjarnegara",
+   "nama_2025": "Kabupaten Banjarnegara"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3305",
+   "nama_lama": "Kab. Kebumen",
+   "nama_2025": "Kabupaten Kebumen"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3305062018",
+   "nama_lama": "Kloposawit",
+   "nama_2025": "Klapasawit"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3305102017",
+   "nama_lama": "Tanjungseto",
+   "nama_2025": "Tunjungseto"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3305132002",
+   "nama_lama": "Kewayuhan",
+   "nama_2025": "Kuwayuhan"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3305142003",
+   "nama_lama": "Sidoarjo",
+   "nama_2025": "Sidoharjo"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3305152016",
+   "nama_lama": "Banyuroto",
+   "nama_2025": "Banyurata"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3305162015",
+   "nama_lama": "Banjarejo",
+   "nama_2025": "Banjareja"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3305182013",
+   "nama_lama": "Donorejo",
+   "nama_2025": "Donorojo"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3305262010",
+   "nama_lama": "Kalisana",
+   "nama_2025": "Kalisono"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3306",
+   "nama_lama": "Kab. Purworejo",
+   "nama_2025": "Kabupaten Purworejo"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3306122020",
+   "nama_lama": "DI",
+   "nama_2025": "Dilem"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3307",
+   "nama_lama": "Kab. Wonosobo",
+   "nama_2025": "Kabupaten Wonosobo"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3307132013",
+   "nama_lama": "DI",
+   "nama_2025": "Dieng"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3308",
+   "nama_lama": "Kab. Magelang",
+   "nama_2025": "Kabupaten Magelang"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3309",
+   "nama_lama": "Kab. Boyolali",
+   "nama_2025": "Kabupaten Boyolali"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3309112009",
+   "nama_lama": "DI",
+   "nama_2025": "Dibal"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3310",
+   "nama_lama": "Kab. Klaten",
+   "nama_2025": "Kabupaten Klaten"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3311",
+   "nama_lama": "Kab. Sukoharjo",
+   "nama_2025": "Kabupaten Sukoharjo"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3312",
+   "nama_lama": "Kab. Wonogiri",
+   "nama_2025": "Kabupaten Wonogiri"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3313",
+   "nama_lama": "Kab. Karanganyar",
+   "nama_2025": "Kabupaten Karanganyar"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3314",
+   "nama_lama": "Kab. Sragen",
+   "nama_2025": "Kabupaten Sragen"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3315",
+   "nama_lama": "Kab. Grobogan",
+   "nama_2025": "Kabupaten Grobogan"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3315042007",
+   "nama_lama": "DI",
+   "nama_2025": "Dimoro"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3316",
+   "nama_lama": "Kab. Blora",
+   "nama_2025": "Kabupaten Blora"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3317",
+   "nama_lama": "Kab. Rembang",
+   "nama_2025": "Kabupaten Rembang"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3318",
+   "nama_lama": "Kab. Pati",
+   "nama_2025": "Kabupaten Pati"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3319",
+   "nama_lama": "Kab. Kudus",
+   "nama_2025": "Kabupaten Kudus"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3320",
+   "nama_lama": "Kab. Jepara",
+   "nama_2025": "Kabupaten Jepara"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3321",
+   "nama_lama": "Kab. Demak",
+   "nama_2025": "Kabupaten Demak"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3322",
+   "nama_lama": "Kab. Semarang",
+   "nama_2025": "Kabupaten Semarang"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3322132013",
+   "nama_lama": "DI",
+   "nama_2025": "Diwak"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3323",
+   "nama_lama": "Kab. Temanggung",
+   "nama_2025": "Kabupaten Temanggung"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3324",
+   "nama_lama": "Kab. Kendal",
+   "nama_2025": "Kabupaten Kendal"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3325",
+   "nama_lama": "Kab. Batang",
+   "nama_2025": "Kabupaten Batang"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3326",
+   "nama_lama": "Kab. Pekalongan",
+   "nama_2025": "Kabupaten Pekalongan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3327",
+   "nama_lama": "Kab. Pemalang",
+   "nama_2025": "Kabupaten Pemalang"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3328",
+   "nama_lama": "Kab. Tegal",
+   "nama_2025": "Kabupaten Tegal"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3328152016",
+   "nama_lama": "DI",
+   "nama_2025": "Dinuk"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3329",
+   "nama_lama": "Kab. Brebes",
+   "nama_2025": "Kabupaten Brebes"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3329132006",
+   "nama_lama": "Kupangputat",
+   "nama_2025": "Kubangputat"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3401",
+   "nama_lama": "Kab. Kulon Progo",
+   "nama_2025": "Kabupaten Kulon Progo"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3402",
+   "nama_lama": "Kab. Bantul",
+   "nama_2025": "Kabupaten Bantul"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3403",
+   "nama_lama": "Kab. Gunungkidul",
+   "nama_2025": "Kabupaten Gunungkidul"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3404",
+   "nama_lama": "Kab. Sleman",
+   "nama_2025": "Kabupaten Sleman"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3501",
+   "nama_lama": "Kab. Pacitan",
+   "nama_2025": "Kabupaten Pacitan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3502",
+   "nama_lama": "Kab. Ponorogo",
+   "nama_2025": "Kabupaten Ponorogo"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3503",
+   "nama_lama": "Kab. Trenggalek",
+   "nama_2025": "Kabupaten Trenggalek"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3504",
+   "nama_lama": "Kab. Tulungagung",
+   "nama_2025": "Kabupaten Tulungagung"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3505",
+   "nama_lama": "Kab. Blitar",
+   "nama_2025": "Kabupaten Blitar"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3506",
+   "nama_lama": "Kab. Kediri",
+   "nama_2025": "Kabupaten Kediri"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3507",
+   "nama_lama": "Kab. Malang",
+   "nama_2025": "Kabupaten Malang"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3507052006",
+   "nama_lama": "Amandanom",
+   "nama_2025": "Amadanom"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3507092005",
+   "nama_lama": "Gedogkulon",
+   "nama_2025": "Gedok Kulon"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3507092006",
+   "nama_lama": "Gedogwetan",
+   "nama_2025": "Gedok Wetan"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3507122004",
+   "nama_lama": "Ngebrug",
+   "nama_2025": "Ngebruk"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3507132012",
+   "nama_lama": "DI",
+   "nama_2025": "Dilem"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3507152012",
+   "nama_lama": "Tambaksari",
+   "nama_2025": "Tambakasri"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3507162015",
+   "nama_lama": "Duwet Kerajan",
+   "nama_2025": "Duwet Krajan"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3507192003",
+   "nama_lama": "Gelanggang",
+   "nama_2025": "Glanggang"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3508",
+   "nama_lama": "Kab. Lumajang",
+   "nama_2025": "Kabupaten Lumajang"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3508101004",
+   "nama_lama": "DI",
+   "nama_2025": "Ditotrunan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3509",
+   "nama_lama": "Kab. Jember",
+   "nama_2025": "Kabupaten Jember"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3510",
+   "nama_lama": "Kab. Banyuwangi",
+   "nama_2025": "Kabupaten Banyuwangi"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3511",
+   "nama_lama": "Kab. Bondowoso",
+   "nama_2025": "Kabupaten Bondowoso"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3512",
+   "nama_lama": "Kab. Situbondo",
+   "nama_2025": "Kabupaten Situbondo"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3513",
+   "nama_lama": "Kab. Probolinggo",
+   "nama_2025": "Kabupaten Probolinggo"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "351316",
+   "nama_lama": "Pejarakan",
+   "nama_2025": "Pajarakan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3514",
+   "nama_lama": "Kab. Pasuruan",
+   "nama_2025": "Kabupaten Pasuruan"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3514062001",
+   "nama_lama": "Oro Oro Puleh",
+   "nama_2025": "Oro-Oro Pule"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3514062021",
+   "nama_lama": "Tundosuro/tundosoro",
+   "nama_2025": "Tundosoro"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3514152010",
+   "nama_lama": "Oro-orobulu",
+   "nama_2025": "Orobulu"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3514232013",
+   "nama_lama": "Patuguhan",
+   "nama_2025": "Patuguran"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3515",
+   "nama_lama": "Kab. Sidoarjo",
+   "nama_2025": "Kabupaten Sidoarjo"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3516",
+   "nama_lama": "Kab. Mojokerto",
+   "nama_2025": "Kabupaten Mojokerto"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3516012016",
+   "nama_lama": "DI",
+   "nama_2025": "Dinoyo"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3516022004",
+   "nama_lama": "DI",
+   "nama_2025": "Dilem"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3517",
+   "nama_lama": "Kab. Jombang",
+   "nama_2025": "Kabupaten Jombang"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "351708",
+   "nama_lama": "DI",
+   "nama_2025": "Diwek"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3517082011",
+   "nama_lama": "DI",
+   "nama_2025": "Diwek"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3518",
+   "nama_lama": "Kab. Nganjuk",
+   "nama_2025": "Kabupaten Nganjuk"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3518121007",
+   "nama_lama": "Sokomoro",
+   "nama_2025": "Sukomoro"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3518131010",
+   "nama_lama": "Cangkriman",
+   "nama_2025": "Cangkringan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3519",
+   "nama_lama": "Kab. Madiun",
+   "nama_2025": "Kabupaten Madiun"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3519082006",
+   "nama_lama": "DI",
+   "nama_2025": "Dimong"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3520",
+   "nama_lama": "Kab. Magetan",
+   "nama_2025": "Kabupaten Magetan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3521",
+   "nama_lama": "Kab. Ngawi",
+   "nama_2025": "Kabupaten Ngawi"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3521062002",
+   "nama_lama": "DI",
+   "nama_2025": "Dinden"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3522",
+   "nama_lama": "Kab. Bojonegoro",
+   "nama_2025": "Kabupaten Bojonegoro"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "352212",
+   "nama_lama": "Sumberejo",
+   "nama_2025": "Sumberrejo"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3522172009",
+   "nama_lama": "Sumberrejo",
+   "nama_2025": "Sumberejo"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3523",
+   "nama_lama": "Kab. Tuban",
+   "nama_2025": "Kabupaten Tuban"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3523022018",
+   "nama_lama": "DI",
+   "nama_2025": "Dingil"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3523062001",
+   "nama_lama": "DI",
+   "nama_2025": "Dikir"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3523181001",
+   "nama_lama": "Payuran",
+   "nama_2025": "Panyuran"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3524",
+   "nama_lama": "Kab. Lamongan",
+   "nama_2025": "Kabupaten Lamongan"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3524202007",
+   "nama_lama": "DI",
+   "nama_2025": "Dibee"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3524252007",
+   "nama_lama": "DI",
+   "nama_2025": "Dinoyo"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3525",
+   "nama_lama": "Kab. Gresik",
+   "nama_2025": "Kabupaten Gresik"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3525182011",
+   "nama_lama": "DI",
+   "nama_2025": "Diponggo"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3526",
+   "nama_lama": "Kab. Bangkalan",
+   "nama_2025": "Kabupaten Bangkalan"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3526022011",
+   "nama_lama": "Saggra Agung",
+   "nama_2025": "Sanggra Agung"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3526042010",
+   "nama_lama": "Tangjungjati",
+   "nama_2025": "Tanjung Jati"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3526162006",
+   "nama_lama": "Patenteng",
+   "nama_2025": "Patengteng"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3526162007",
+   "nama_lama": "Srabi Barat",
+   "nama_2025": "Serabi Barat"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3526162008",
+   "nama_lama": "Srabi Timur",
+   "nama_2025": "Serabi Timur"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3527",
+   "nama_lama": "Kab. Sampang",
+   "nama_2025": "Kabupaten Sampang"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3527012005",
+   "nama_lama": "DI",
+   "nama_2025": "Disanah"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3528",
+   "nama_lama": "Kab. Pamekasan",
+   "nama_2025": "Kabupaten Pamekasan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3529",
+   "nama_lama": "Kab. Sumenep",
+   "nama_2025": "Kabupaten Sumenep"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "3573051004",
+   "nama_lama": "DI",
+   "nama_2025": "Dinoyo"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3601",
+   "nama_lama": "Kab. Pandeglang",
+   "nama_2025": "Kabupaten Pandeglang"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3602",
+   "nama_lama": "Kab. Lebak",
+   "nama_2025": "Kabupaten Lebak"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "360228",
+   "nama_lama": "Cigemlong",
+   "nama_2025": "Cigemblong"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3603",
+   "nama_lama": "Kab. Tangerang",
+   "nama_2025": "Kabupaten Tangerang"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "3604",
+   "nama_lama": "Kab. Serang",
+   "nama_2025": "Kabupaten Serang"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5101",
+   "nama_lama": "Kab. Jembrana",
+   "nama_2025": "Kabupaten Jembrana"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5102",
+   "nama_lama": "Kab. Tabanan",
+   "nama_2025": "Kabupaten Tabanan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5103",
+   "nama_lama": "Kab. Badung",
+   "nama_2025": "Kabupaten Badung"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5104",
+   "nama_lama": "Kab. Gianyar",
+   "nama_2025": "Kabupaten Gianyar"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5105",
+   "nama_lama": "Kab. Klungkung",
+   "nama_2025": "Kabupaten Klungkung"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5106",
+   "nama_lama": "Kab. Bangli",
+   "nama_2025": "Kabupaten Bangli"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5107",
+   "nama_lama": "Kab. Karangasem",
+   "nama_2025": "Kabupaten Karangasem"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5108",
+   "nama_lama": "Kab. Buleleng",
+   "nama_2025": "Kabupaten Buleleng"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5201",
+   "nama_lama": "Kab. Lombok Barat",
+   "nama_2025": "Kabupaten Lombok Barat"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5202",
+   "nama_lama": "Kab. Lombok Tengah",
+   "nama_2025": "Kabupaten Lombok Tengah"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5203",
+   "nama_lama": "Kab. Lombok Timur",
+   "nama_2025": "Kabupaten Lombok Timur"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5204",
+   "nama_lama": "Kab. Sumbawa",
+   "nama_2025": "Kabupaten Sumbawa"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5204182002",
+   "nama_lama": "Karang DI",
+   "nama_2025": "Karang Dima"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5205",
+   "nama_lama": "Kab. Dompu",
+   "nama_2025": "Kabupaten Dompu"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5206",
+   "nama_lama": "Kab. Bima",
+   "nama_2025": "Kabupaten Bima"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5206022002",
+   "nama_lama": "Rasabau",
+   "nama_2025": "Rasabou"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5206042016",
+   "nama_lama": "DI",
+   "nama_2025": "Diha"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5206052014",
+   "nama_lama": "Rianmau",
+   "nama_2025": "Riamau"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5206062014",
+   "nama_lama": "Bajo Pulo",
+   "nama_2025": "Bajo Pulau"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5206062017",
+   "nama_lama": "Lamera",
+   "nama_2025": "Lamere"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5206072005",
+   "nama_lama": "Hadirasa",
+   "nama_2025": "Hidirasa"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5206142001",
+   "nama_lama": "Labuhan Kenanga",
+   "nama_2025": "Labuan Kananga"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5206152004",
+   "nama_lama": "Kanata",
+   "nama_2025": "Kananta"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5206172001",
+   "nama_lama": "Kabaro",
+   "nama_2025": "Kaboro"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5206182003",
+   "nama_lama": "Tolongondoa",
+   "nama_2025": "Tonggondoa"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5207",
+   "nama_lama": "Kab. Sumbawa Barat",
+   "nama_2025": "Kabupaten Sumbawa Barat"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5208",
+   "nama_lama": "Kab. Lombok Utara",
+   "nama_2025": "Kabupaten Lombok Utara"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5271011011",
+   "nama_lama": "Pajarakan Karya",
+   "nama_2025": "Pejarakan Karya"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5271041004",
+   "nama_lama": "Tanjung Karang",
+   "nama_2025": "Tanjung Karang Permai"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "527105",
+   "nama_lama": "Selaprang",
+   "nama_2025": "Selaparang"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5301",
+   "nama_lama": "Kab. Kupang",
+   "nama_2025": "Kabupaten Kupang"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5302",
+   "nama_lama": "Kab Timor Tengah Selatan",
+   "nama_2025": "Kabupaten Timor Tengah Selatan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5303",
+   "nama_lama": "Kab. Timor Tengah Utara",
+   "nama_2025": "Kabupaten Timor Tengah Utara"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5304",
+   "nama_lama": "Kab. Belu",
+   "nama_2025": "Kabupaten Belu"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5304012008",
+   "nama_lama": "DI",
+   "nama_2025": "Dirun"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5305",
+   "nama_lama": "Kab. Alor",
+   "nama_2025": "Kabupaten Alor"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "530517",
+   "nama_lama": "Pantar Baru Laut",
+   "nama_2025": "Pantar Barat Laut"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5306",
+   "nama_lama": "Kab. Flores Timur",
+   "nama_2025": "Kabupaten Flores Timur"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5306012007",
+   "nama_lama": "Nawokote",
+   "nama_2025": "Nawakote"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5306042008",
+   "nama_lama": "Mudakaputu",
+   "nama_2025": "Mudakeputu"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5306052022",
+   "nama_lama": "Latonliwo Dua",
+   "nama_2025": "Laton Liwo II"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5306072002",
+   "nama_lama": "Watanhura",
+   "nama_2025": "Watanhura I"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5306072019",
+   "nama_lama": "Kawuta",
+   "nama_2025": "Kewuta"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5306082010",
+   "nama_lama": "Bukit Seburi I",
+   "nama_2025": "Bukit Saburi I"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5306082019",
+   "nama_lama": "Bungalima",
+   "nama_2025": "Bugalima"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5306082024",
+   "nama_lama": "Bukit Seburi Ii",
+   "nama_2025": "Bukit Saburi II"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5306082035",
+   "nama_lama": "Wolokibang",
+   "nama_2025": "Woloklibang"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5306092009",
+   "nama_lama": "Samsoge",
+   "nama_2025": "Samasoge"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5306102004",
+   "nama_lama": "Teromh",
+   "nama_2025": "Terong"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5306102014",
+   "nama_lama": "Belota",
+   "nama_2025": "Bloto"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5306102016",
+   "nama_lama": "Lamalata",
+   "nama_2025": "Lamalota"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5306112009",
+   "nama_lama": "Pepakelu",
+   "nama_2025": "Pepageka"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5306112010",
+   "nama_lama": "Lambunga",
+   "nama_2025": "Lamabunga"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5306122002",
+   "nama_lama": "Tuagoetobi",
+   "nama_2025": "Tuwagoetobi"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5306132019",
+   "nama_lama": "Bayuntaa",
+   "nama_2025": "Bajuntaa"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5306132021",
+   "nama_lama": "Nelelamawangi Dua",
+   "nama_2025": "Nelelamawangi II"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5306152004",
+   "nama_lama": "Paingnapang",
+   "nama_2025": "Painapang"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5306152005",
+   "nama_lama": "Baluk Herin",
+   "nama_2025": "Balukhering"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5306172004",
+   "nama_lama": "Tikatukan",
+   "nama_2025": "Tikatukang"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5306192001",
+   "nama_lama": "Kelike",
+   "nama_2025": "Kalike"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5306192002",
+   "nama_lama": "Kelike Aimatan",
+   "nama_2025": "Kalike Aimatan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5307",
+   "nama_lama": "Kab. Sikka",
+   "nama_2025": "Kabupaten Sikka"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5308",
+   "nama_lama": "Kab. Ende",
+   "nama_2025": "Kabupaten Ende"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5308062018",
+   "nama_lama": "DI",
+   "nama_2025": "Dile"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5309",
+   "nama_lama": "Kab. Ngada",
+   "nama_2025": "Kabupaten Ngada"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5309022031",
+   "nama_lama": "Malanuza Satu",
+   "nama_2025": "Malanuza I"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5309022032",
+   "nama_lama": "Sarasedu Satu",
+   "nama_2025": "Sarasedu I"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5309062027",
+   "nama_lama": "Ubedolumolo Satu",
+   "nama_2025": "Ubedolumolo I"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5309072017",
+   "nama_lama": "Piga Satu",
+   "nama_2025": "Piga I"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5309092021",
+   "nama_lama": "Taen Terong Satu",
+   "nama_2025": "Taen Terong I"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5309092022",
+   "nama_lama": "Taen Terong Dua",
+   "nama_2025": "Taen Terong II"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5309182005",
+   "nama_lama": "Boba Satu",
+   "nama_2025": "Boba I"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5309182012",
+   "nama_lama": "Were Dua",
+   "nama_2025": "Were II"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5309192005",
+   "nama_lama": "Sobo Satu",
+   "nama_2025": "Sobo I"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5309192006",
+   "nama_lama": "Rakateda Satu",
+   "nama_2025": "Rakateda I"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5309192007",
+   "nama_lama": "Rakateda Dua",
+   "nama_2025": "Rakateda II"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5309202004",
+   "nama_lama": "Warupele Satu",
+   "nama_2025": "Warupele I"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5309202005",
+   "nama_lama": "Warupele Dua",
+   "nama_2025": "Warupele II"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5310",
+   "nama_lama": "Kab. Manggarai",
+   "nama_2025": "Kabupaten Manggarai"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5310142004",
+   "nama_lama": "DI",
+   "nama_2025": "Dimpong"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5311",
+   "nama_lama": "Kab. Sumba Timur",
+   "nama_2025": "Kabupaten Sumba Timur"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5312",
+   "nama_lama": "Kab. Sumba Barat",
+   "nama_2025": "Kabupaten Sumba Barat"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5313",
+   "nama_lama": "Kab. Lembata",
+   "nama_2025": "Kabupaten Lembata"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5313012009",
+   "nama_lama": "Belobaja",
+   "nama_2025": "Belabaja"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5313022001",
+   "nama_lama": "Atakera",
+   "nama_2025": "Atakore"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5313042008",
+   "nama_lama": "DI",
+   "nama_2025": "Dikesare"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5313062004",
+   "nama_lama": "Walang Sawah",
+   "nama_2025": "Walangsawa"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5313062005",
+   "nama_lama": "Mahal I",
+   "nama_2025": "Mahal"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5313062010",
+   "nama_lama": "Hoelea I",
+   "nama_2025": "Hoelea"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5313072002",
+   "nama_lama": "Benihading I",
+   "nama_2025": "Benihading"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5314",
+   "nama_lama": "Kab. Rote Ndao",
+   "nama_2025": "Kabupaten Rote Ndao"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5315",
+   "nama_lama": "Kab. Manggarai Barat",
+   "nama_2025": "Kabupaten Manggarai Barat"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5316",
+   "nama_lama": "Kab. Nagekeo",
+   "nama_2025": "Kabupaten Nagekeo"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5317",
+   "nama_lama": "Kab. Sumba Tengah",
+   "nama_2025": "Kabupaten Sumba Tengah"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5318",
+   "nama_lama": "Kab. Sumba Barat Daya",
+   "nama_2025": "Kabupaten Sumba Barat Daya"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5318032018",
+   "nama_lama": "DI",
+   "nama_2025": "Dikira"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5318062001",
+   "nama_lama": "DI",
+   "nama_2025": "Dinjo"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5319",
+   "nama_lama": "Kab. Manggarai Timur",
+   "nama_2025": "Kabupaten Manggarai Timur"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5320",
+   "nama_lama": "Kab. Sabu Raijua",
+   "nama_2025": "Kabupaten Sabu Raijua"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "5321",
+   "nama_lama": "Kab. Malaka",
+   "nama_2025": "Kabupaten Malaka"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "5321092005",
+   "nama_lama": "DI",
+   "nama_2025": "Dirma"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6101",
+   "nama_lama": "Kab. Sambas",
+   "nama_2025": "Kabupaten Sambas"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6102",
+   "nama_lama": "Kab. Mempawah",
+   "nama_2025": "Kabupaten Mempawah"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6103",
+   "nama_lama": "Kab. Sanggau",
+   "nama_2025": "Kabupaten Sanggau"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6104",
+   "nama_lama": "Kab. Ketapang",
+   "nama_2025": "Kabupaten Ketapang"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6105",
+   "nama_lama": "Kab. Sintang",
+   "nama_2025": "Kabupaten Sintang"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "6105072010",
+   "nama_lama": "Pangkadan Sungai Rupa",
+   "nama_2025": "Pengkadan Sungai Rupa"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6106",
+   "nama_lama": "Kab. Kapuas Hulu",
+   "nama_2025": "Kabupaten Kapuas Hulu"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "6106012007",
+   "nama_lama": "Datah DI",
+   "nama_2025": "Datah Dian"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6107",
+   "nama_lama": "Kab. Bengkayang",
+   "nama_2025": "Kabupaten Bengkayang"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6108",
+   "nama_lama": "Kab. Landak",
+   "nama_2025": "Kabupaten Landak"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "6108062014",
+   "nama_lama": "Anik DI",
+   "nama_2025": "Anik Dingir"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6109",
+   "nama_lama": "Kab. Sekadau",
+   "nama_2025": "Kabupaten Sekadau"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6110",
+   "nama_lama": "Kab. Melawi",
+   "nama_2025": "Kabupaten Melawi"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6111",
+   "nama_lama": "Kab. Kayong Utara",
+   "nama_2025": "Kabupaten Kayong Utara"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6112",
+   "nama_lama": "Kab. Kubu Raya",
+   "nama_2025": "Kabupaten Kubu Raya"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6201",
+   "nama_lama": "Kab. Kotawaringin Barat",
+   "nama_2025": "Kabupaten Kotawaringin Barat"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6202",
+   "nama_lama": "Kab. Kotawaringin Timur",
+   "nama_2025": "Kabupaten Kotawaringin Timur"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6203",
+   "nama_lama": "Kab. Kapuas",
+   "nama_2025": "Kabupaten Kapuas"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "6203142006",
+   "nama_lama": "Tumbang DI",
+   "nama_2025": "Tumbang Diring"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6204",
+   "nama_lama": "Kab. Barito Selatan",
+   "nama_2025": "Kabupaten Barito Selatan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6205",
+   "nama_lama": "Kab. Barito Utara",
+   "nama_2025": "Kabupaten Barito Utara"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6206",
+   "nama_lama": "Kab. Katingan",
+   "nama_2025": "Kabupaten Katingan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6207",
+   "nama_lama": "Kab. Seruyan",
+   "nama_2025": "Kabupaten Seruyan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6208",
+   "nama_lama": "Kab. Sukamara",
+   "nama_2025": "Kabupaten Sukamara"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6209",
+   "nama_lama": "Kab. Lamandau",
+   "nama_2025": "Kabupaten Lamandau"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6210",
+   "nama_lama": "Kab. Gunung Mas",
+   "nama_2025": "Kabupaten Gunung Mas"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "6210102008",
+   "nama_lama": "Tumbang Tuwe",
+   "nama_2025": "Tumbang Tuwe Hantapang"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6211",
+   "nama_lama": "Kab. Pulang Pisau",
+   "nama_2025": "Kabupaten Pulang Pisau"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "6211022005",
+   "nama_lama": "Papuyu I Sei. Pasanan",
+   "nama_2025": "Papuyu I Sei Pasaman"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6212",
+   "nama_lama": "Kab. Murung Raya",
+   "nama_2025": "Kabupaten Murung Raya"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "6212012001",
+   "nama_lama": "DI",
+   "nama_2025": "Dirung"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6213",
+   "nama_lama": "Kab. Barito Timur",
+   "nama_2025": "Kabupaten Barito Timur"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "6213012009",
+   "nama_lama": "DI",
+   "nama_2025": "Didi"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6301",
+   "nama_lama": "Kab. Tanah Laut",
+   "nama_2025": "Kabupaten Tanah Laut"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "6301022011",
+   "nama_lama": "Simpang Empat Sungai Baru",
+   "nama_2025": "Simpang Empat"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6302",
+   "nama_lama": "Kab. Kotabaru",
+   "nama_2025": "Kabupaten Kotabaru"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "6302062015",
+   "nama_lama": "DI",
+   "nama_2025": "Dirgahayu"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6303",
+   "nama_lama": "Kab. Banjar",
+   "nama_2025": "Kabupaten Banjar"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6304",
+   "nama_lama": "Kab. Barito Kuala",
+   "nama_2025": "Kabupaten Barito Kuala"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6305",
+   "nama_lama": "Kab. Tapin",
+   "nama_2025": "Kabupaten Tapin"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6306",
+   "nama_lama": "Kab. Hulu Sungai Selatan",
+   "nama_2025": "Kabupaten Hulu Sungai Selatan"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "6306082015",
+   "nama_lama": "Teluk Kabak",
+   "nama_2025": "Teluk Labak"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6307",
+   "nama_lama": "Kab. Hulu Sungai Tengah",
+   "nama_2025": "Kabupaten Hulu Sungai Tengah"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "6307022011",
+   "nama_lama": "Baru",
+   "nama_2025": "Baru Waki"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6308",
+   "nama_lama": "Kab. Hulu Sungai Utara",
+   "nama_2025": "Kabupaten Hulu Sungai Utara"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6309",
+   "nama_lama": "Kab. Tabalong",
+   "nama_2025": "Kabupaten Tabalong"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6310",
+   "nama_lama": "Kab. Tanah Bumbu",
+   "nama_2025": "Kabupaten Tanah Bumbu"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6311",
+   "nama_lama": "Kab. Balangan",
+   "nama_2025": "Kabupaten Balangan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6401",
+   "nama_lama": "Kab. Paser",
+   "nama_2025": "Kabupaten Paser"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "6401102003",
+   "nama_lama": "Libur DI",
+   "nama_2025": "Libur Dinding"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6402",
+   "nama_lama": "Kab. Kutai Kartanegara",
+   "nama_2025": "Kabupaten Kutai Kartanegara"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "6402122005",
+   "nama_lama": "Umaq DI",
+   "nama_2025": "Umaq Dian"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6403",
+   "nama_lama": "Kab. Berau",
+   "nama_2025": "Kabupaten Berau"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6407",
+   "nama_lama": "Kab. Kutai Barat",
+   "nama_2025": "Kabupaten Kutai Barat"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "6407072008",
+   "nama_lama": "Pepes Asa",
+   "nama_2025": "Pepas Asa"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "6407082013",
+   "nama_lama": "Tapulang",
+   "nama_2025": "Tepulang"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "6407092004",
+   "nama_lama": "DI",
+   "nama_2025": "Dingin"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "6407092008",
+   "nama_lama": "Cempedes",
+   "nama_2025": "Cempedas"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "6407122001",
+   "nama_lama": "Gerungung",
+   "nama_2025": "Gerunggung"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "6407172015",
+   "nama_lama": "Kendisiq",
+   "nama_2025": "Kendesiq"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "6407202005",
+   "nama_lama": "Sember Bangun",
+   "nama_2025": "Sumber Bangun"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6408",
+   "nama_lama": "Kab. Kutai Timur",
+   "nama_2025": "Kabupaten Kutai Timur"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6409",
+   "nama_lama": "Kab. Penajam Paser Utara",
+   "nama_2025": "Kabupaten Penajam Paser Utara"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6411",
+   "nama_lama": "Kab. Mahakam Ulu",
+   "nama_2025": "Kabupaten Mahakam Ulu"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "6472051004",
+   "nama_lama": "Sungai Siring",
+   "nama_2025": "Sungai Siring Pelita"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6501",
+   "nama_lama": "Kab. Bulungan",
+   "nama_2025": "Kabupaten Bulungan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6502",
+   "nama_lama": "Kab. Malinau",
+   "nama_2025": "Kabupaten Malinau"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "6502042001",
+   "nama_lama": "Data DI",
+   "nama_2025": "Data Dian"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6503",
+   "nama_lama": "Kab. Nunukan",
+   "nama_2025": "Kabupaten Nunukan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "6504",
+   "nama_lama": "Kab. Tana Tidung",
+   "nama_2025": "Kabupaten Tana Tidung"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7101",
+   "nama_lama": "Kab. Bolaang Mongondow",
+   "nama_2025": "Kabupaten Bolaang Mongondow"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7101122022",
+   "nama_lama": "DI",
+   "nama_2025": "Diat"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7102",
+   "nama_lama": "Kab. Minahasa",
+   "nama_2025": "Kabupaten Minahasa"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7103",
+   "nama_lama": "Kab. Kepulauan Sangihe",
+   "nama_2025": "Kabupaten Kepulauan Sangihe"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7104",
+   "nama_lama": "Kab. Kepulauan Talaud",
+   "nama_2025": "Kabupaten Kepulauan Talaud"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7105",
+   "nama_lama": "Kab. Minahasa Selatan",
+   "nama_2025": "Kabupaten Minahasa Selatan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7106",
+   "nama_lama": "Kab. Minahasa Utara",
+   "nama_2025": "Kabupaten Minahasa Utara"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "710605",
+   "nama_lama": "DI",
+   "nama_2025": "Dimembe"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7106052016",
+   "nama_lama": "DI",
+   "nama_2025": "Dimembe"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7107",
+   "nama_lama": "Kab. Minahasa Tenggara",
+   "nama_2025": "Kabupaten Minahasa Tenggara"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7108",
+   "nama_lama": "Kab. Bolaang Mongondow Utara",
+   "nama_2025": "Kabupaten Bolaang Mongondow Utara"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7109",
+   "nama_lama": "Kab. Kep. Siau Tagulandang Biaro",
+   "nama_2025": "Kabupaten Kep. Siau Tagulandang Biaro"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7110",
+   "nama_lama": "Kab. Bolaang Mongondow Timur",
+   "nama_2025": "Kabupaten Bolaang Mongondow Timur"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7111",
+   "nama_lama": "Kab. Bolaang Mongondow Selatan",
+   "nama_2025": "Kabupaten Bolaang Mongondow Selatan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7201",
+   "nama_lama": "Kab. Banggai",
+   "nama_2025": "Kabupaten Banggai"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7201032008",
+   "nama_lama": "DI",
+   "nama_2025": "Dimpalon"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7201102014",
+   "nama_lama": "Rangga-rangga",
+   "nama_2025": "Ranga-Ranga"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7202",
+   "nama_lama": "Kab. Poso",
+   "nama_2025": "Kabupaten Poso"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7202052007",
+   "nama_lama": "DI",
+   "nama_2025": "Didiri"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "720225",
+   "nama_lama": "Lore Piore",
+   "nama_2025": "Lore Peore"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7203",
+   "nama_lama": "Kab. Donggala",
+   "nama_2025": "Kabupaten Donggala"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7204",
+   "nama_lama": "Kab. Toli Toli",
+   "nama_2025": "Kabupaten Toli-Toli"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7204092008",
+   "nama_lama": "DI",
+   "nama_2025": "Diule"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7205",
+   "nama_lama": "Kab. Buol",
+   "nama_2025": "Kabupaten Buol"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7205082008",
+   "nama_lama": "DI",
+   "nama_2025": "Diat"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7205092007",
+   "nama_lama": "DI",
+   "nama_2025": "Diapati"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7206",
+   "nama_lama": "Kab. Morowali",
+   "nama_2025": "Kabupaten Morowali"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7207",
+   "nama_lama": "Kab. Banggai Kepulauan",
+   "nama_2025": "Kabupaten Banggai Kepulauan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7208",
+   "nama_lama": "Kab. Parigi Moutong",
+   "nama_2025": "Kabupaten Parigi Moutong"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7209",
+   "nama_lama": "Kab. Tojo Una Una",
+   "nama_2025": "Kabupaten Tojo Una Una"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7210",
+   "nama_lama": "Kab. Sigi",
+   "nama_2025": "Kabupaten Sigi"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7211",
+   "nama_lama": "Kab. Banggai Laut",
+   "nama_2025": "Kabupaten Banggai Laut"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7212",
+   "nama_lama": "Kab. Morowali Utara",
+   "nama_2025": "Kabupaten Morowali Utara"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7301",
+   "nama_lama": "Kab. Kepulauan Selayar",
+   "nama_2025": "Kabupaten Kepulauan Selayar"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7302",
+   "nama_lama": "Kab. Bulukumba",
+   "nama_2025": "Kabupaten Bulukumba"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7303",
+   "nama_lama": "Kab. Bantaeng",
+   "nama_2025": "Kabupaten Bantaeng"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7304",
+   "nama_lama": "Kab. Jeneponto",
+   "nama_2025": "Kabupaten Jeneponto"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7305",
+   "nama_lama": "Kab. Takalar",
+   "nama_2025": "Kabupaten Takalar"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7306",
+   "nama_lama": "Kab. Gowa",
+   "nama_2025": "Kabupaten Gowa"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7307",
+   "nama_lama": "Kab. Sinjai",
+   "nama_2025": "Kabupaten Sinjai"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7308",
+   "nama_lama": "Kab. Bone",
+   "nama_2025": "Kabupaten Bone"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7309",
+   "nama_lama": "Kab. Maros",
+   "nama_2025": "Kabupaten Maros"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7309122006",
+   "nama_lama": "Bonto Marannu",
+   "nama_2025": "Tengkuru"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7310",
+   "nama_lama": "Kab. Pangkajene Dan Kepulauan",
+   "nama_2025": "Kabupaten Pangkajene dan Kepulauan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7311",
+   "nama_lama": "Kab. Barru",
+   "nama_2025": "Kabupaten Barru"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7312",
+   "nama_lama": "Kab. Soppeng",
+   "nama_2025": "Kabupaten Soppeng"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "731202",
+   "nama_lama": "Liliraja",
+   "nama_2025": "Liliriaja"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7313",
+   "nama_lama": "Kab. Wajo",
+   "nama_2025": "Kabupaten Wajo"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7314",
+   "nama_lama": "Kab. Sidenreng Rappang",
+   "nama_2025": "Kabupaten Sidenreng Rappang"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7315",
+   "nama_lama": "Kab. Pinrang",
+   "nama_2025": "Kabupaten Pinrang"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7316",
+   "nama_lama": "Kab. Enrekang",
+   "nama_2025": "Kabupaten Enrekang"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7317",
+   "nama_lama": "Kab. Luwu",
+   "nama_2025": "Kabupaten Luwu"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7318",
+   "nama_lama": "Kab. Tana Toraja",
+   "nama_2025": "Kabupaten Tana Toraja"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "731801",
+   "nama_lama": "Saluputi",
+   "nama_2025": "Salupputti"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7322",
+   "nama_lama": "Kab. Luwu Utara",
+   "nama_2025": "Kabupaten Luwu Utara"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7324",
+   "nama_lama": "Kab. Luwu Timur",
+   "nama_2025": "Kabupaten Luwu Timur"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7326",
+   "nama_lama": "Kab. Toraja Utara",
+   "nama_2025": "Kabupaten Toraja Utara"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7326031004",
+   "nama_lama": "Nanggala Sanpiak Salu",
+   "nama_2025": "Nanggala Sanpiak Satu"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7373011003",
+   "nama_lama": "Amasangan",
+   "nama_2025": "Ammasangan"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7373021003",
+   "nama_lama": "Sabbang Paru",
+   "nama_2025": "Sabbamparu"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7373041008",
+   "nama_lama": "Petonjangan",
+   "nama_2025": "Pentojangan"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7373051006",
+   "nama_lama": "Salotellue",
+   "nama_2025": "Salutellue"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7373061001",
+   "nama_lama": "Tomarundung",
+   "nama_2025": "Tamarundung"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7401",
+   "nama_lama": "Kab. Kolaka",
+   "nama_2025": "Kabupaten Kolaka"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7402",
+   "nama_lama": "Kab. Konawe",
+   "nama_2025": "Kabupaten Konawe"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7402212009",
+   "nama_lama": "DI",
+   "nama_2025": "Diolo"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7402282012",
+   "nama_lama": "Amandete",
+   "nama_2025": "Amendete"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7402322011",
+   "nama_lama": "Asinowowo",
+   "nama_2025": "Asoniwowo"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7403",
+   "nama_lama": "Kab. Muna",
+   "nama_2025": "Kabupaten Muna"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7404",
+   "nama_lama": "Kab. Buton",
+   "nama_2025": "Kabupaten Buton"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7405",
+   "nama_lama": "Kab. Konawe Selatan",
+   "nama_2025": "Kabupaten Konawe Selatan"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7405022012",
+   "nama_lama": "Puungoni",
+   "nama_2025": "Puunggoni"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7406",
+   "nama_lama": "Kab. Bombana",
+   "nama_2025": "Kabupaten Bombana"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7406011016",
+   "nama_lama": "Barangka",
+   "nama_2025": "Barangga"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7406012009",
+   "nama_lama": "Pokohrumba",
+   "nama_2025": "Pokurumba"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7406012019",
+   "nama_lama": "Matiro Walie",
+   "nama_2025": "Mattiro Walie"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7406072006",
+   "nama_lama": "Lameong-meong",
+   "nama_2025": "Lameo-meong"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7406082009",
+   "nama_lama": "Batusampe Indah",
+   "nama_2025": "Batu Sempe Indah"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7406092005",
+   "nama_lama": "Watu Mende",
+   "nama_2025": "Watu Mentade"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7406102001",
+   "nama_lama": "Tanpabulu",
+   "nama_2025": "Tampabulu"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7406212001",
+   "nama_lama": "Lambikasi",
+   "nama_2025": "Lombakasih"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7407",
+   "nama_lama": "Kab. Wakatobi",
+   "nama_2025": "Kabupaten Wakatobi"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7408",
+   "nama_lama": "Kab. Kolaka Utara",
+   "nama_2025": "Kabupaten Kolaka Utara"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7408072004",
+   "nama_lama": "Pumbolo",
+   "nama_2025": "Puumbolo"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7409",
+   "nama_lama": "Kab. Konawe Utara",
+   "nama_2025": "Kabupaten Konawe Utara"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7410",
+   "nama_lama": "Kab. Buton Utara",
+   "nama_2025": "Kabupaten Buton Utara"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7411",
+   "nama_lama": "Kab. Kolaka Timur",
+   "nama_2025": "Kabupaten Kolaka Timur"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7411042009",
+   "nama_lama": "Wundumbite",
+   "nama_2025": "Wundubite"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7411052018",
+   "nama_lama": "Lalolere",
+   "nama_2025": "Lalolera"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7411052019",
+   "nama_lama": "Pomborea",
+   "nama_2025": "Pomburea"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7411072006",
+   "nama_lama": "Puosu",
+   "nama_2025": "Puuosu"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7412",
+   "nama_lama": "Kab. Konawe Kepulauan",
+   "nama_2025": "Kabupaten Konawe Kepulauan"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7412032005",
+   "nama_lama": "DI",
+   "nama_2025": "Dimba"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7412032006",
+   "nama_lama": "Mata DI",
+   "nama_2025": "Mata Dimba"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7413",
+   "nama_lama": "Kab. Muna Barat",
+   "nama_2025": "Kabupaten Muna Barat"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7414",
+   "nama_lama": "Kab. Buton Tengah",
+   "nama_2025": "Kabupaten Buton Tengah"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7415",
+   "nama_lama": "Kab. Buton Selatan",
+   "nama_2025": "Kabupaten Buton Selatan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7501",
+   "nama_lama": "Kab. Gorontalo",
+   "nama_2025": "Kabupaten Gorontalo"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7501092006",
+   "nama_lama": "DI",
+   "nama_2025": "Diloniyohu"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7502",
+   "nama_lama": "Kab. Boalemo",
+   "nama_2025": "Kabupaten Boalemo"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7502012027",
+   "nama_lama": "DI",
+   "nama_2025": "Diloato"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7502022010",
+   "nama_lama": "DI",
+   "nama_2025": "Dimito"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7503",
+   "nama_lama": "Kab. Bone Bolango",
+   "nama_2025": "Kabupaten Bone Bolango"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7504",
+   "nama_lama": "Kab. Pohuwato",
+   "nama_2025": "Kabupaten Pohuwato"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7505",
+   "nama_lama": "Kab. Gorontalo Utara",
+   "nama_2025": "Kabupaten Gorontalo Utara"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "7505102007",
+   "nama_lama": "DI",
+   "nama_2025": "Didingga"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7601",
+   "nama_lama": "Kab. Pasangkayu",
+   "nama_2025": "Kabupaten Pasangkayu"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7602",
+   "nama_lama": "Kab. Mamuju",
+   "nama_2025": "Kabupaten Mamuju"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "760216",
+   "nama_lama": "Kep. Bala Balakang",
+   "nama_2025": "Kepulauan Bala Balakang"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7603",
+   "nama_lama": "Kab. Mamasa",
+   "nama_2025": "Kabupaten Mamasa"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7604",
+   "nama_lama": "Kab. Polewali Mandar",
+   "nama_2025": "Kabupaten Polewali Mandar"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7605",
+   "nama_lama": "Kab. Majene",
+   "nama_2025": "Kabupaten Majene"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "7606",
+   "nama_lama": "Kab. Mamuju Tengah",
+   "nama_2025": "Kabupaten Mamuju Tengah"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "8101",
+   "nama_lama": "Kab. Maluku Tengah",
+   "nama_2025": "Kabupaten Maluku Tengah"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "8102",
+   "nama_lama": "Kab. Maluku Tenggara",
+   "nama_2025": "Kabupaten Maluku Tenggara"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "8102132016",
+   "nama_lama": "DI",
+   "nama_2025": "Disuk"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "8103",
+   "nama_lama": "Kab. Kepulauan Tanimbar",
+   "nama_2025": "Kabupaten Kepulauan Tanimbar"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "8104",
+   "nama_lama": "Kab. Buru",
+   "nama_2025": "Kabupaten Buru"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "8105",
+   "nama_lama": "Kab. Seram Bagian Timur",
+   "nama_2025": "Kabupaten Seram Bagian Timur"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "8105072001",
+   "nama_lama": "DI",
+   "nama_2025": "Dihil"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "8106",
+   "nama_lama": "Kab. Seram Bagian Barat",
+   "nama_2025": "Kabupaten Seram Bagian Barat"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "8107",
+   "nama_lama": "Kab. Kepulauan Aru",
+   "nama_2025": "Kabupaten Kepulauan Aru"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "8108",
+   "nama_lama": "Kab. Maluku Barat Daya",
+   "nama_2025": "Kabupaten Maluku Barat Daya"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "810803",
+   "nama_lama": "Mdona Hyera",
+   "nama_2025": "Kepulauan Luang Sermata"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "8109",
+   "nama_lama": "Kab. Buru Selatan",
+   "nama_2025": "Kabupaten Buru Selatan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "8201",
+   "nama_lama": "Kab. Halmahera Barat",
+   "nama_2025": "Kabupaten Halmahera Barat"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "8202",
+   "nama_lama": "Kab. Halmahera Tengah",
+   "nama_2025": "Kabupaten Halmahera Tengah"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "8203",
+   "nama_lama": "Kab. Halmahera Utara",
+   "nama_2025": "Kabupaten Halmahera Utara"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "8203072010",
+   "nama_lama": "Soa Sangaji DI",
+   "nama_2025": "Soa Sangaji Dim-Dim"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "8204",
+   "nama_lama": "Kab. Halmahera Selatan",
+   "nama_2025": "Kabupaten Halmahera Selatan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "8205",
+   "nama_lama": "Kab. Kepulauan Sula",
+   "nama_2025": "Kabupaten Kepulauan Sula"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "8206",
+   "nama_lama": "Kab. Halmahera Timur",
+   "nama_2025": "Kabupaten Halmahera Timur"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "8207",
+   "nama_lama": "Kab. Pulau Morotai",
+   "nama_2025": "Kabupaten Pulau Morotai"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "8208",
+   "nama_lama": "Kab. Pulau Taliabu",
+   "nama_2025": "Kabupaten Pulau Taliabu"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9103",
+   "nama_lama": "Kab. Jayapura",
+   "nama_2025": "Kabupaten Jayapura"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9105",
+   "nama_lama": "Kab. Kepulauan Yapen",
+   "nama_2025": "Kabupaten Kepulauan Yapen"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9106",
+   "nama_lama": "Kab. Biak Numfor",
+   "nama_2025": "Kabupaten Biak Numfor"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9106092004",
+   "nama_lama": "DI",
+   "nama_2025": "Diano"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9110",
+   "nama_lama": "Kab. Sarmi",
+   "nama_2025": "Kabupaten Sarmi"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9111",
+   "nama_lama": "Kab. Keerom",
+   "nama_2025": "Kabupaten Keerom"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9115",
+   "nama_lama": "Kab. Waropen",
+   "nama_2025": "Kabupaten Waropen"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9115102004",
+   "nama_lama": "DI",
+   "nama_2025": "Dirou"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9115102005",
+   "nama_lama": "DI",
+   "nama_2025": "Diwah"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9119",
+   "nama_lama": "Kab. Supiori",
+   "nama_2025": "Kabupaten Supiori"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9119012011",
+   "nama_lama": "DI",
+   "nama_2025": "Didiabolo"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9120",
+   "nama_lama": "Kab. Mamberamo Raya",
+   "nama_2025": "Kabupaten Mamberamo Raya"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9202",
+   "nama_lama": "Kab. Manokwari",
+   "nama_2025": "Kabupaten Manokwari"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202032001",
+   "nama_lama": "DI",
+   "nama_2025": "Dindey"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9202152006",
+   "nama_lama": "DI",
+   "nama_2025": "Dihara"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9203",
+   "nama_lama": "Kab. Fak Fak",
+   "nama_2025": "Kabupaten Fak Fak"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9206",
+   "nama_lama": "Kab. Teluk Bintuni",
+   "nama_2025": "Kabupaten Teluk Bintuni"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "920618",
+   "nama_lama": "Biscoop-7",
+   "nama_2025": "Biscoop"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9207",
+   "nama_lama": "Kab. Teluk Wondama",
+   "nama_2025": "Kabupaten Teluk Wondama"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9208",
+   "nama_lama": "Kab. Kaimana",
+   "nama_2025": "Kabupaten Kaimana"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9211",
+   "nama_lama": "Kab. Manokwari Selatan",
+   "nama_2025": "Kabupaten Manokwari Selatan"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9211032002",
+   "nama_lama": "DI",
+   "nama_2025": "Disi"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9211042007",
+   "nama_lama": "DI",
+   "nama_2025": "Dihisu"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9211042012",
+   "nama_lama": "DI",
+   "nama_2025": "Dibera"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9212",
+   "nama_lama": "Kab. Pegunungan Arfak",
+   "nama_2025": "Kabupaten Pegunungan Arfak"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "921205",
+   "nama_lama": "DI",
+   "nama_2025": "Didohu"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9212052003",
+   "nama_lama": "DI",
+   "nama_2025": "Dibetik"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9212052014",
+   "nama_lama": "DI",
+   "nama_2025": "Disra"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9212062008",
+   "nama_lama": "DI",
+   "nama_2025": "Disura"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9301",
+   "nama_lama": "Kab. Merauke",
+   "nama_2025": "Kabupaten Merauke"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9302",
+   "nama_lama": "Kab. Boven DI",
+   "nama_2025": "Kabupaten Boven Digoel"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9302082005",
+   "nama_lama": "Ogenatan",
+   "nama_2025": "Ogenetan"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9302152003",
+   "nama_lama": "Waghai",
+   "nama_2025": "Wagai"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9302192001",
+   "nama_lama": "Metto",
+   "nama_2025": "Meto"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9302202003",
+   "nama_lama": "Kombai",
+   "nama_2025": "Kombay"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9302202004",
+   "nama_lama": "Biwage",
+   "nama_2025": "Biwage 1"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9302202005",
+   "nama_lama": "Biwage Dua",
+   "nama_2025": "Biwage 2"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9303",
+   "nama_lama": "Kab. Mappi",
+   "nama_2025": "Kabupaten Mappi"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9304",
+   "nama_lama": "Kab. Asmat",
+   "nama_2025": "Kabupaten Asmat"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9401",
+   "nama_lama": "Kab. Nabire",
+   "nama_2025": "Kabupaten Nabire"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "940114",
+   "nama_lama": "DI",
+   "nama_2025": "Dipa"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9401142002",
+   "nama_lama": "DI",
+   "nama_2025": "Dikiya"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9402",
+   "nama_lama": "Kab. Puncak Jaya",
+   "nama_2025": "Kabupaten Puncak Jaya"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9402072006",
+   "nama_lama": "DI",
+   "nama_2025": "Digi"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9402182007",
+   "nama_lama": "DI",
+   "nama_2025": "Diraluk"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9402202010",
+   "nama_lama": "DI",
+   "nama_2025": "Digolome"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9403",
+   "nama_lama": "Kab. Paniai",
+   "nama_2025": "Kabupaten Paniai"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9403022013",
+   "nama_lama": "DI",
+   "nama_2025": "Digiugii"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9403032009",
+   "nama_lama": "DI",
+   "nama_2025": "Dinubutu"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9403042009",
+   "nama_lama": "Obaya DI",
+   "nama_2025": "Obaya Dimi"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9403092004",
+   "nama_lama": "DI",
+   "nama_2025": "Dimiya"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9404",
+   "nama_lama": "Kab. Mimika",
+   "nama_2025": "Kabupaten Mimika"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9404062002",
+   "nama_lama": "DI",
+   "nama_2025": "Diloa"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9405",
+   "nama_lama": "Kab. Puncak",
+   "nama_2025": "Kabupaten Puncak"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9406",
+   "nama_lama": "Kab. Dogiyai",
+   "nama_2025": "Kabupaten Dogiyai"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9406012006",
+   "nama_lama": "DI",
+   "nama_2025": "Dikiyouwo"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9406022006",
+   "nama_lama": "DI",
+   "nama_2025": "Diyoudimi"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9406072006",
+   "nama_lama": "DI",
+   "nama_2025": "Digikebo"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9406092002",
+   "nama_lama": "DI",
+   "nama_2025": "Diyeugi"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9407",
+   "nama_lama": "Kab. Intan Jaya",
+   "nama_2025": "Kabupaten Intan Jaya"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9408",
+   "nama_lama": "Kab. Deiyai",
+   "nama_2025": "Kabupaten Deiyai"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9408032006",
+   "nama_lama": "DI",
+   "nama_2025": "Diita"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9408042006",
+   "nama_lama": "DI",
+   "nama_2025": "Digibagata"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9408042010",
+   "nama_lama": "DI",
+   "nama_2025": "Diyai"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9408042019",
+   "nama_lama": "DI",
+   "nama_2025": "Digikotu"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9501",
+   "nama_lama": "Kab. Jayawijaya",
+   "nama_2025": "Kabupaten Jayawijaya"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9501122003",
+   "nama_lama": "DI",
+   "nama_2025": "Dinggilmo"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9502",
+   "nama_lama": "Kab. Pegunungan Bintang",
+   "nama_2025": "Kabupaten Pegunungan Bintang"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9502022010",
+   "nama_lama": "DI",
+   "nama_2025": "Diip"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9502042007",
+   "nama_lama": "DI",
+   "nama_2025": "Dipol"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9502072005",
+   "nama_lama": "DI",
+   "nama_2025": "Dikdon"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9503",
+   "nama_lama": "Kab. Yahukimo",
+   "nama_2025": "Kabupaten Yahukimo"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "950333",
+   "nama_lama": "DI",
+   "nama_2025": "Dirwemna"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9503332001",
+   "nama_lama": "DI",
+   "nama_2025": "Dirwemna"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9503352006",
+   "nama_lama": "DI",
+   "nama_2025": "Dinggila"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9503382012",
+   "nama_lama": "DI",
+   "nama_2025": "Dildau"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9503412004",
+   "nama_lama": "DI",
+   "nama_2025": "Dirik"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9503472006",
+   "nama_lama": "DI",
+   "nama_2025": "Dindok"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9503482004",
+   "nama_lama": "DI",
+   "nama_2025": "Digitme"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9504",
+   "nama_lama": "Kab. Tolikara",
+   "nama_2025": "Kabupaten Tolikara"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9504052012",
+   "nama_lama": "DI",
+   "nama_2025": "Didelonik"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9504242012",
+   "nama_lama": "DI",
+   "nama_2025": "Dimbara"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9504342007",
+   "nama_lama": "DI",
+   "nama_2025": "Dimbara"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9504442005",
+   "nama_lama": "Leragawi/megagirakuk",
+   "nama_2025": "Leragawi/Megagirakusk"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9505",
+   "nama_lama": "Kab. Mamberamo Tengah",
+   "nama_2025": "Kabupaten Mamberamo Tengah"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9505022002",
+   "nama_lama": "DI",
+   "nama_2025": "Dibunggen"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9506",
+   "nama_lama": "Kab. Yalimo",
+   "nama_2025": "Kabupaten Yalimo"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9507",
+   "nama_lama": "Kab. Lanny Jaya",
+   "nama_2025": "Kabupaten Lanny Jaya"
+  },
+  {
+   "type": "KEC",
+   "kd_dagri": "950705",
+   "nama_lama": "DI",
+   "nama_2025": "Dimba"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9507052001",
+   "nama_lama": "DI",
+   "nama_2025": "Dimba"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9507172006",
+   "nama_lama": "DI",
+   "nama_2025": "Dingun"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9507242007",
+   "nama_lama": "DI",
+   "nama_2025": "Dinuwi"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9508",
+   "nama_lama": "Kab. Nduga",
+   "nama_2025": "Kabupaten Nduga"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9508012007",
+   "nama_lama": "DI",
+   "nama_2025": "Dim"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9508032006",
+   "nama_lama": "DI",
+   "nama_2025": "Disendobo"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9508072005",
+   "nama_lama": "DI",
+   "nama_2025": "Digilimu"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9508162008",
+   "nama_lama": "DI",
+   "nama_2025": "Diringgama"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9508242004",
+   "nama_lama": "DI",
+   "nama_2025": "Digilimu"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9601",
+   "nama_lama": "Kab. Sorong",
+   "nama_2025": "Kabupaten Sorong"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9601062003",
+   "nama_lama": "Wariayau",
+   "nama_2025": "Wariyau"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9601192001",
+   "nama_lama": "DI",
+   "nama_2025": "Disfra"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9602",
+   "nama_lama": "Kab. Sorong Selatan",
+   "nama_2025": "Kabupaten Sorong Selatan"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9603",
+   "nama_lama": "Kab. Raja Ampat",
+   "nama_2025": "Kabupaten Raja Ampat"
+  },
+  {
+   "type": "DES",
+   "kd_dagri": "9603102001",
+   "nama_lama": "DI",
+   "nama_2025": "Dibalal"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9604",
+   "nama_lama": "Kab. Tambrauw",
+   "nama_2025": "Kabupaten Tambrauw"
+  },
+  {
+   "type": "KAB",
+   "kd_dagri": "9605",
+   "nama_lama": "Kab. Maybrat",
+   "nama_2025": "Kabupaten Maybrat"
+  }
+ ]
+}

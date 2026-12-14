@@ -1,0 +1,16 @@
+{
+ "720620": {
+  "nama": "Sombori Kepulauan",
+  "lat": -3.2837694,
+  "lng": 122.4264878,
+  "kelas": "perkiraan_toponim",
+  "sumber": "nominatim_osm_odbl_2026-12-14: Pulau Sombori (place=islet); bukan pusat pemerintahan"
+ },
+ "920231": {
+  "nama": "Aimasi",
+  "lat": -0.9299427,
+  "lng": 133.7268088,
+  "kelas": "perkiraan_toponim",
+  "sumber": "nominatim_osm_odbl_2026-12-14: Aimasi/SP III Aimasi (place=village); bukan pusat pemerintahan"
+ }
+}

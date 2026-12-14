@@ -1,0 +1,113 @@
+{
+ "edisi_referensi": "Kepmendagri No 300.2.2-2138 Tahun 2025",
+ "sumber_referensi": "https://github.com/cahyadsn/wilayah db/wilayah.sql (MIT License, (c) 2025 cahya dsn)",
+ "per_tingkat": {
+  "PRO": {
+   "ganti_ejaan": 1,
+   "rows": 38,
+   "tetap": 37,
+   "with_bps": 38,
+   "with_coord": 38
+  },
+  "KAB": {
+   "ganti_ejaan": 422,
+   "rows": 514,
+   "tetap": 92,
+   "with_bps": 514,
+   "with_coord": 514
+  },
+  "KEC": {
+   "baru_2025": 8,
+   "ganti_ejaan": 50,
+   "rows": 7285,
+   "tetap": 7227,
+   "with_bps": 7274,
+   "with_coord": 7279
+  },
+  "DES": {
+   "baru_2025": 9,
+   "ganti_ejaan": 305,
+   "kode_baru_dari_seed": 90,
+   "rows": 83762,
+   "tetap": 83358,
+   "with_bps": 83619,
+   "with_coord": 0
+  }
+ },
+ "bps_saja": {
+  "KEC": 14,
+  "DES": 584
+ },
+ "kode_seed_tanpa_padanan_2025": [
+  {
+   "kd_dagri": "7206072021",
+   "nama": "Mbokitta",
+   "seed_id": 73811
+  },
+  {
+   "kd_dagri": "7402361009",
+   "nama": "Watunggarandu",
+   "seed_id": 78655
+  },
+  {
+   "kd_dagri": "7407071011",
+   "nama": "Rukuwa",
+   "seed_id": 79668
+  },
+  {
+   "kd_dagri": "8105022046",
+   "nama": "Kwawor Kecil Mata Ata",
+   "seed_id": 82947
+  },
+  {
+   "kd_dagri": "8105022047",
+   "nama": "Kwawor Kecil Mata Wawa",
+   "seed_id": 82946
+  },
+  {
+   "kd_dagri": "8105022048",
+   "nama": "Kwawor Besar Ena",
+   "seed_id": 82945
+  },
+  {
+   "kd_dagri": "8105022049",
+   "nama": "Kwawor Besar Witau",
+   "seed_id": 82944
+  },
+  {
+   "kd_dagri": "9302032004",
+   "nama": "Jetetkun",
+   "seed_id": 87890
+  },
+  {
+   "kd_dagri": "9304082007",
+   "nama": "Tomor",
+   "seed_id": 88249
+  },
+  {
+   "kd_dagri": "9603152006",
+   "nama": "Saupapir",
+   "seed_id": 85519
+  },
+  {
+   "kd_dagri": "9603181001",
+   "nama": "Waisai",
+   "seed_id": 85604
+  },
+  {
+   "kd_dagri": "9603181002",
+   "nama": "Sapordanco",
+   "seed_id": 85605
+  },
+  {
+   "kd_dagri": "9603181003",
+   "nama": "Bonkawir",
+   "seed_id": 85606
+  },
+  {
+   "kd_dagri": "9603181004",
+   "nama": "Warmasen",
+   "seed_id": 85607
+  }
+ ]
+}
